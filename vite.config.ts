@@ -1,7 +1,7 @@
 import { defineConfig } from "vite";
 
 function normalizeBasePath(raw?: string): string {
-  const val = (raw ?? "/scioly/").trim();
+  const val = (raw ?? "/scioly.rocks/").trim();
   if (!val || val === "/") return "/";
   const withLeading = val.startsWith("/") ? val : `/${val}`;
   return withLeading.endsWith("/") ? withLeading : `${withLeading}/`;
