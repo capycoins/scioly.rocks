@@ -5,7 +5,9 @@
  */
 
 const APP_CACHE = "scioly-app-v1";
-const IMG_CACHE = "scioly-img-v1";
+// v2: drop caches populated by the old handler that re-fetched <img>
+// requests with mode "cors" (throws/fails in some browsers, breaking photos).
+const IMG_CACHE = "scioly-img-v2";
 const MAX_IMG_ENTRIES = 250;
 const MAX_IMG_BYTES = 50 * 1024 * 1024; // 50 MB cap
 const ALLOWED_IMAGE_ORIGIN = "https://www.scioly.rocks";
@@ -62,21 +64,39 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  // Bounded cache for verified scioly.rocks JPEG photos only
-  if (url.origin === ALLOWED_IMAGE_ORIGIN && url.pathname.endsWith(".jpg") && !url.pathname.includes("/starter/")) {
+  // Bounded cache for verified scioly.rocks JPEG photos only.
+  // Apex host (https://scioly.rocks) 301-redirects to www; cache it under the same rules.
+  const isPhotoOrigin = url.origin === ALLOWED_IMAGE_ORIGIN || url.origin === "https://scioly.rocks";
+  if (isPhotoOrigin && url.pathname.endsWith(".jpg") && !url.pathname.includes("/starter/")) {
     event.respondWith(
-      caches.open(IMG_CACHE).then(async (cache) => {
-        const cached = await cache.match(req);
-        if (cached) return cached;
+      (async () => {
+        try {
+          const cache = await caches.open(IMG_CACHE);
+          const cached = await cache.match(req);
+          if (cached) return cached;
 
-        const networkRes = await fetch(req, { mode: "cors", credentials: "omit" });
-        const ct = (networkRes.headers.get("content-type") || "").toLowerCase();
-        if (networkRes.ok && ct.startsWith("image/jpeg")) {
-          const clone = networkRes.clone();
-          cache.put(req, clone).then(() => enforceImageCacheBudget(cache)).catch(() => {});
+          // <img> requests are mode "no-cors". Upgrading the existing Request
+          // to mode "cors" throws in some browsers (notably Firefox/Safari),
+          // which rejected respondWith and broke EVERY photo. Try the CORS
+          // fetch only as a cacheable fast path, and always fall back to
+          // fetching the request exactly as the page issued it.
+          let networkRes;
+          try {
+            networkRes = await fetch(req, { mode: "cors", credentials: "omit" });
+          } catch {
+            networkRes = await fetch(req);
+          }
+          const ct = (networkRes.headers.get("content-type") || "").toLowerCase();
+          if (networkRes.ok && ct.startsWith("image/jpeg")) {
+            const clone = networkRes.clone();
+            cache.put(req, clone).then(() => enforceImageCacheBudget(cache)).catch(() => {});
+          }
+          return networkRes;
+        } catch {
+          // Cache storage failed — deliver the photo straight from the network.
+          return fetch(req);
         }
-        return networkRes;
-      })
+      })()
     );
     return;
   }

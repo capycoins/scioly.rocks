@@ -1,4 +1,4 @@
-import { APP_CONFIG, imageUrl } from "../config.ts";
+import { APP_CONFIG, imageFallbackUrl, imageUrl } from "../config.ts";
 import { loadDifficultySnapshot, loadImagesManifest, loadMinerals, loadRocks } from "../lib/dataLoader.ts";
 import { el, formatCapyCoins } from "../lib/dom.ts";
 import { issueIdentificationChallenge, submitChallengeAnswer } from "../lib/rewardClient.ts";
@@ -34,6 +34,7 @@ export function renderIdentificationView(subject: Subject): HTMLElement {
   let difficultyData: DifficultySnapshot | null = null;
   let recentPhotoKeys: string[] = [];
   let consecutiveFailures = 0;
+  const photoLoadFailures = new Map<string, number>();
   let current: PhotoCandidate | null = null;
   let nextQueued: PhotoCandidate | null = null;
   let activeChallengeId: string | null = null;
@@ -251,7 +252,7 @@ export function renderIdentificationView(subject: Subject): HTMLElement {
         el("p", { className: "muted", style: "margin:0;" }, ["Could not load specimen photos from scioly.rocks after repeated tries. No attempts were recorded. Keep studying offline with flashcards."]),
         el("div", { className: "row" }, [
           el("button", { type: "button", className: "btn btn-primary", onClick: () => navigateTo("flashcards") }, ["Go to Flashcards"]),
-          el("button", { type: "button", className: "btn", onClick: () => { consecutiveFailures = 0; loadQuestion(); } }, ["Retry Photos"]),
+          el("button", { type: "button", className: "btn", onClick: () => { consecutiveFailures = 0; photoLoadFailures.clear(); appStore.clearFailedPhotoUrls(); nextQueued = null; loadQuestion(); } }, ["Retry Photos"]),
         ]),
       ]));
       return;
@@ -259,19 +260,50 @@ export function renderIdentificationView(subject: Subject): HTMLElement {
 
     const active = current;
     const frame = el("div", { className: "specimen-frame" }, [el("span", { className: "muted" }, ["Loading specimen photo..."])]);
-    const img = el("img", { src: active.url, alt: `Mystery ${subject === "minerals" ? "mineral" : "rock"} specimen photo`, decoding: "async", loading: "eager" }) as HTMLImageElement;
+    // Attach handlers BEFORE setting src: a cached/preloaded photo can
+    // complete before listeners registered after src is set would see it.
+    const img = el("img", { alt: `Mystery ${subject === "minerals" ? "mineral" : "rock"} specimen photo`, decoding: "async", loading: "eager" }) as HTMLImageElement;
     img.style.display = "none";
-    img.addEventListener("load", () => {
-      consecutiveFailures = 0; img.style.display = "block"; frame.replaceChildren(img);
+    let settled = false;
+    const onLoad = () => {
+      if (settled) return; settled = true;
+      consecutiveFailures = 0; photoLoadFailures.delete(active.url);
+      img.style.display = "block"; frame.replaceChildren(img);
       if (photoShownAtMs === 0) photoShownAtMs = performance.now();
-    });
-    img.addEventListener("error", () => {
+    };
+    const onError = () => {
+      if (settled) return;
+      const failures = (photoLoadFailures.get(active.url) ?? 0) + 1;
+      photoLoadFailures.set(active.url, failures);
+      if (failures === 1) {
+        // Transient failure (or www.scioly.rocks hiccup): retry this same
+        // photo once on the apex host before giving up on it.
+        settled = false;
+        img.src = imageFallbackUrl(subject, active.specimen.folder, active.index);
+        return;
+      }
+      if (failures === 2) {
+        // Apex also failed: one last try on the primary URL (fresh fetch).
+        settled = false;
+        img.src = active.url;
+        return;
+      }
+      settled = true;
       appStore.markPhotoFailed(active.url);
       consecutiveFailures += 1;
       if (consecutiveFailures >= APP_CONFIG.consecutiveFailureLimit) renderQuestion();
       else { nextQueued = null; loadQuestion(); }
-    });
+    };
+    img.addEventListener("load", onLoad);
+    img.addEventListener("error", onError);
     frame.appendChild(img);
+    img.src = active.url;
+    // Cached-image race: if the load already finished synchronously, the
+    // event may not (re)fire — treat a complete image explicitly.
+    if (img.complete) {
+      if (img.naturalWidth > 0) onLoad();
+      else onError();
+    }
 
     const questionCard = el("div", { className: "card stack" }, [frame]);
     if (hintsRevealedCount > 0) {

@@ -77,6 +77,8 @@ class AppStore {
 
   markPhotoFailed(url: string): void { this.state.failedPhotoUrls.add(url); }
 
+  clearFailedPhotoUrls(): void { this.state.failedPhotoUrls.clear(); }
+
   async initAuth(): Promise<void> {
     this.applyThemeAndMotion();
     const sb = getSupabaseClient();

@@ -45,7 +45,7 @@ export interface ImagesManifest {
   rocks: Record<string, FolderManifestEntry>;
 }
 
-export interface DifficultyPhotoStat { c: number; i: number; s: number; t: DifficultyTier; }
+export interface DifficultyPhotoStat { t: DifficultyTier; }
 
 export interface DifficultySnapshot {
   status: string; fetchedAt: string | null; statsAvailable: { minerals: boolean; rocks: boolean };

@@ -31,6 +31,19 @@ export function imageUrl(subject: Subject, folder: string, index: number): strin
   return `${APP_CONFIG.imageBaseUrl}/${safeFolder}/${safeIndex}.jpg`;
 }
 
+/** Same photo on the apex host (scioly.rocks), used as a retry when www fails. */
+export function imageFallbackUrl(subject: Subject, folder: string, index: number): string {
+  const primary = imageUrl(subject, folder, index);
+  try {
+    const u = new URL(primary);
+    if (u.hostname.startsWith("www.")) {
+      u.hostname = u.hostname.slice("www.".length);
+      return u.toString();
+    }
+  } catch { /* fall through to primary */ }
+  return primary;
+}
+
 export function getAuthRedirectUrl(): string {
   return new URL(APP_CONFIG.basePath, window.location.origin).toString();
 }
