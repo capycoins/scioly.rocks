@@ -1,0 +1,2331 @@
+{
+  "status": "VERIFIED",
+  "note": "Run `npm run data:verify-images -- --incremental` to verify changed folders.",
+  "oversizedThresholdBytes": 512000,
+  "verifiedAt": "2026-12-12T15:42:58.900Z",
+  "totals": {
+    "officialMineralsDeclared": 22667,
+    "additionalMineralsDeclared": 155,
+    "officialRocksDeclared": 2376,
+    "verified": 25029
+  },
+  "minerals": {
+    "Actinolite": {
+      "declaredCount": 209,
+      "verifiedCount": 208,
+      "missingIndexes": [
+        208
+      ],
+      "oversizedIndexes": [
+        77,
+        86,
+        87,
+        88,
+        89,
+        95,
+        99,
+        119,
+        124,
+        127,
+        128,
+        131
+      ],
+      "official": true
+    },
+    "Agate": {
+      "declaredCount": 148,
+      "verifiedCount": 148,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        75,
+        78,
+        80,
+        83,
+        86,
+        91,
+        92,
+        102,
+        104,
+        105,
+        122,
+        137,
+        146
+      ],
+      "official": true
+    },
+    "Alabaster": {
+      "declaredCount": 24,
+      "verifiedCount": 24,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        12,
+        16,
+        21,
+        22
+      ],
+      "official": true
+    },
+    "Albite": {
+      "declaredCount": 150,
+      "verifiedCount": 150,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        26,
+        75,
+        85,
+        87,
+        92,
+        93,
+        96,
+        98,
+        101,
+        102,
+        126,
+        129,
+        134,
+        147,
+        148,
+        149
+      ],
+      "official": true
+    },
+    "Almandine": {
+      "declaredCount": 150,
+      "verifiedCount": 150,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        21,
+        77,
+        79,
+        89,
+        94,
+        96,
+        100,
+        101,
+        102,
+        105,
+        106,
+        117,
+        119,
+        120,
+        135,
+        136,
+        139,
+        140,
+        141,
+        142,
+        147,
+        148
+      ],
+      "official": true
+    },
+    "Amazonite": {
+      "declaredCount": 149,
+      "verifiedCount": 149,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        101,
+        104,
+        110,
+        124,
+        128,
+        137,
+        141,
+        143
+      ],
+      "official": true
+    },
+    "Amethyst": {
+      "declaredCount": 148,
+      "verifiedCount": 148,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        32,
+        104,
+        107
+      ],
+      "official": true
+    },
+    "Apophyllite": {
+      "declaredCount": 583,
+      "verifiedCount": 583,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        83,
+        84,
+        86,
+        95,
+        98,
+        113,
+        125,
+        135
+      ],
+      "official": true
+    },
+    "Aragonite": {
+      "declaredCount": 424,
+      "verifiedCount": 424,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        26,
+        74,
+        83,
+        89,
+        90,
+        98,
+        100,
+        101,
+        107,
+        109,
+        112,
+        122,
+        134
+      ],
+      "official": true
+    },
+    "Augite": {
+      "declaredCount": 192,
+      "verifiedCount": 192,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        5,
+        78,
+        80,
+        85,
+        94,
+        96,
+        97,
+        101,
+        111,
+        115,
+        120,
+        121,
+        122,
+        128,
+        148
+      ],
+      "official": true
+    },
+    "Aventurine": {
+      "declaredCount": 40,
+      "verifiedCount": 40,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        19,
+        23,
+        26,
+        29,
+        39
+      ],
+      "official": true
+    },
+    "Azurite": {
+      "declaredCount": 585,
+      "verifiedCount": 585,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        120,
+        122,
+        125,
+        127
+      ],
+      "official": true
+    },
+    "Barite": {
+      "declaredCount": 586,
+      "verifiedCount": 586,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        98
+      ],
+      "official": true
+    },
+    "Beryl": {
+      "declaredCount": 590,
+      "verifiedCount": 590,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        9,
+        17,
+        56,
+        57,
+        68,
+        74,
+        79,
+        83,
+        86,
+        92,
+        96,
+        105,
+        119,
+        123,
+        128,
+        131,
+        132,
+        133,
+        134,
+        137,
+        143,
+        145
+      ],
+      "official": true
+    },
+    "Biotite": {
+      "declaredCount": 173,
+      "verifiedCount": 173,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        16,
+        89,
+        90,
+        95,
+        100,
+        128,
+        131,
+        143
+      ],
+      "official": true
+    },
+    "Bornite": {
+      "declaredCount": 176,
+      "verifiedCount": 176,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        44,
+        65,
+        80,
+        83,
+        92,
+        102,
+        107,
+        110,
+        113,
+        115,
+        116,
+        119,
+        122,
+        127,
+        132,
+        140
+      ],
+      "official": true
+    },
+    "Calcite": {
+      "declaredCount": 148,
+      "verifiedCount": 148,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        73,
+        77,
+        85,
+        87,
+        147
+      ],
+      "official": true
+    },
+    "Celestite": {
+      "declaredCount": 150,
+      "verifiedCount": 150,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        12,
+        76,
+        81,
+        87,
+        93,
+        96,
+        111,
+        116,
+        117,
+        124,
+        125,
+        135,
+        137,
+        138,
+        144,
+        145,
+        146,
+        147
+      ],
+      "official": true
+    },
+    "Chalcedony": {
+      "declaredCount": 147,
+      "verifiedCount": 147,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        101,
+        110,
+        113,
+        143
+      ],
+      "official": true
+    },
+    "Chalcopyrite": {
+      "declaredCount": 391,
+      "verifiedCount": 391,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        1,
+        49,
+        50,
+        71,
+        76,
+        89,
+        115,
+        116,
+        119,
+        124,
+        125,
+        137,
+        140,
+        145,
+        146,
+        147
+      ],
+      "official": true
+    },
+    "Chrysocolla": {
+      "declaredCount": 150,
+      "verifiedCount": 150,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        70,
+        83,
+        84,
+        86,
+        87,
+        88,
+        89,
+        101,
+        106,
+        107,
+        108,
+        112,
+        114,
+        115,
+        117,
+        129,
+        132,
+        141,
+        144,
+        146
+      ],
+      "official": true
+    },
+    "Citrine": {
+      "declaredCount": 148,
+      "verifiedCount": 148,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        39,
+        83,
+        90,
+        114,
+        122,
+        127,
+        136
+      ],
+      "official": true
+    },
+    "Copper": {
+      "declaredCount": 556,
+      "verifiedCount": 556,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        23,
+        63,
+        91,
+        98,
+        110,
+        114,
+        126,
+        139
+      ],
+      "official": true
+    },
+    "Corundum": {
+      "declaredCount": 595,
+      "verifiedCount": 595,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        91,
+        101,
+        106,
+        107,
+        110,
+        113,
+        116,
+        135
+      ],
+      "official": true
+    },
+    "Diamond": {
+      "declaredCount": 594,
+      "verifiedCount": 594,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        30,
+        31,
+        78,
+        81,
+        85,
+        86,
+        89,
+        92,
+        93,
+        96,
+        99,
+        102,
+        105,
+        106,
+        109,
+        113,
+        114,
+        115,
+        116,
+        118,
+        128,
+        131,
+        146,
+        147,
+        148
+      ],
+      "official": true
+    },
+    "Dioptase": {
+      "declaredCount": 150,
+      "verifiedCount": 150,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        70,
+        84,
+        87,
+        88,
+        105,
+        106,
+        110,
+        111,
+        122,
+        124,
+        128,
+        137,
+        145,
+        146,
+        148
+      ],
+      "official": true
+    },
+    "Dolomite": {
+      "declaredCount": 331,
+      "verifiedCount": 331,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        60,
+        86,
+        92,
+        131,
+        132,
+        133,
+        134,
+        135,
+        140,
+        143
+      ],
+      "official": true
+    },
+    "Epidote": {
+      "declaredCount": 525,
+      "verifiedCount": 525,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        42,
+        92,
+        93,
+        95,
+        96,
+        104,
+        113,
+        116,
+        129,
+        131,
+        144
+      ],
+      "official": true
+    },
+    "Fluorapatite": {
+      "declaredCount": 150,
+      "verifiedCount": 150,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        26,
+        78,
+        91,
+        99,
+        107,
+        108,
+        111,
+        112,
+        113,
+        114,
+        116,
+        120,
+        141
+      ],
+      "official": true
+    },
+    "Fluorite": {
+      "declaredCount": 322,
+      "verifiedCount": 322,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        76,
+        77,
+        86,
+        101,
+        102
+      ],
+      "official": true
+    },
+    "Galena": {
+      "declaredCount": 255,
+      "verifiedCount": 255,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        80,
+        92,
+        101,
+        113,
+        116,
+        129,
+        140
+      ],
+      "official": true
+    },
+    "Goethite": {
+      "declaredCount": 334,
+      "verifiedCount": 334,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        62,
+        74,
+        80,
+        81,
+        83,
+        85,
+        105,
+        108,
+        114,
+        126,
+        128,
+        137
+      ],
+      "official": true
+    },
+    "Gold": {
+      "declaredCount": 585,
+      "verifiedCount": 585,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        44,
+        60,
+        61,
+        65,
+        67,
+        70,
+        72,
+        74,
+        84,
+        85,
+        88,
+        89,
+        91,
+        93,
+        96,
+        102,
+        108,
+        116,
+        118,
+        119,
+        122,
+        124,
+        125,
+        131,
+        135,
+        136,
+        139,
+        140,
+        142,
+        144,
+        145,
+        147,
+        148
+      ],
+      "official": true
+    },
+    "Graphite": {
+      "declaredCount": 172,
+      "verifiedCount": 172,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        12,
+        77,
+        80,
+        86,
+        87,
+        89,
+        90,
+        91,
+        92,
+        99,
+        118,
+        124,
+        130,
+        131,
+        133,
+        135
+      ],
+      "official": true
+    },
+    "Grossular": {
+      "declaredCount": 150,
+      "verifiedCount": 150,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        6,
+        80,
+        81,
+        88,
+        90,
+        104,
+        105,
+        107,
+        108,
+        111,
+        116,
+        117,
+        119,
+        121,
+        126,
+        129,
+        132,
+        145
+      ],
+      "official": true
+    },
+    "Halite": {
+      "declaredCount": 223,
+      "verifiedCount": 223,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        66,
+        78,
+        98,
+        121,
+        126,
+        131,
+        141
+      ],
+      "official": true
+    },
+    "Hematite": {
+      "declaredCount": 415,
+      "verifiedCount": 415,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        11,
+        72,
+        83,
+        86,
+        116,
+        143,
+        146,
+        147
+      ],
+      "official": true
+    },
+    "Hornblende": {
+      "declaredCount": 180,
+      "verifiedCount": 180,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        60,
+        80,
+        83,
+        101,
+        106,
+        119,
+        129,
+        134,
+        137,
+        140
+      ],
+      "official": true
+    },
+    "Jasper": {
+      "declaredCount": 150,
+      "verifiedCount": 150,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        2,
+        74,
+        77,
+        83,
+        89,
+        110,
+        119,
+        125,
+        128,
+        131,
+        132,
+        145
+      ],
+      "official": true
+    },
+    "Kaolinite": {
+      "declaredCount": 160,
+      "verifiedCount": 160,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        75,
+        87,
+        89,
+        92,
+        95,
+        102,
+        104,
+        107,
+        112,
+        113,
+        116,
+        119,
+        136,
+        137
+      ],
+      "official": true
+    },
+    "Kyanite": {
+      "declaredCount": 273,
+      "verifiedCount": 273,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        93,
+        96,
+        119,
+        121,
+        128,
+        131,
+        132
+      ],
+      "official": true
+    },
+    "Labradorite": {
+      "declaredCount": 151,
+      "verifiedCount": 151,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        18,
+        77,
+        79,
+        93,
+        95,
+        98,
+        106,
+        112,
+        122,
+        126,
+        131,
+        134,
+        137,
+        140,
+        143,
+        146
+      ],
+      "official": true
+    },
+    "Lepidolite": {
+      "declaredCount": 238,
+      "verifiedCount": 238,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        85,
+        107,
+        121,
+        122,
+        134,
+        140,
+        144
+      ],
+      "official": true
+    },
+    "Limonite": {
+      "declaredCount": 235,
+      "verifiedCount": 235,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        91,
+        92,
+        98,
+        140
+      ],
+      "official": true
+    },
+    "Magnesite": {
+      "declaredCount": 150,
+      "verifiedCount": 150,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        78,
+        92,
+        108,
+        113,
+        117,
+        120,
+        123,
+        126,
+        128,
+        129,
+        133,
+        134,
+        146
+      ],
+      "official": true
+    },
+    "Magnetite": {
+      "declaredCount": 445,
+      "verifiedCount": 445,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        13,
+        80,
+        88,
+        91,
+        103,
+        122,
+        123,
+        124,
+        125,
+        126,
+        128,
+        134,
+        137,
+        141,
+        143,
+        144
+      ],
+      "official": true
+    },
+    "Malachite": {
+      "declaredCount": 148,
+      "verifiedCount": 148,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        4,
+        8,
+        63,
+        75,
+        77,
+        83,
+        84,
+        138,
+        145
+      ],
+      "official": true
+    },
+    "MilkyQuartz": {
+      "declaredCount": 148,
+      "verifiedCount": 148,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        88,
+        113,
+        120,
+        125,
+        128,
+        131,
+        135,
+        143,
+        146
+      ],
+      "official": true
+    },
+    "Muscovite": {
+      "declaredCount": 230,
+      "verifiedCount": 230,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        5,
+        45,
+        80,
+        83,
+        86,
+        92,
+        94,
+        95,
+        98,
+        99,
+        101,
+        104,
+        116,
+        119,
+        120,
+        122,
+        124
+      ],
+      "official": true
+    },
+    "Olivine": {
+      "declaredCount": 149,
+      "verifiedCount": 149,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        12,
+        14,
+        15,
+        47,
+        67,
+        74,
+        77,
+        80,
+        83,
+        86,
+        87,
+        89,
+        90,
+        91,
+        93,
+        97,
+        98,
+        100,
+        108,
+        110,
+        113,
+        122,
+        142
+      ],
+      "official": true
+    },
+    "Opal": {
+      "declaredCount": 393,
+      "verifiedCount": 393,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        77,
+        98,
+        105,
+        116,
+        137
+      ],
+      "official": true
+    },
+    "Orthoclase": {
+      "declaredCount": 274,
+      "verifiedCount": 274,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        103,
+        106,
+        110
+      ],
+      "official": true
+    },
+    "Prehnite": {
+      "declaredCount": 150,
+      "verifiedCount": 150,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        79,
+        81,
+        84,
+        96,
+        100,
+        105,
+        120,
+        132,
+        146
+      ],
+      "official": true
+    },
+    "Pyrite": {
+      "declaredCount": 148,
+      "verifiedCount": 148,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        20,
+        82,
+        95,
+        111,
+        123
+      ],
+      "official": true
+    },
+    "Pyrolusite": {
+      "declaredCount": 188,
+      "verifiedCount": 188,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        22,
+        37,
+        79,
+        87,
+        96,
+        99,
+        112,
+        117,
+        124,
+        129,
+        139,
+        140
+      ],
+      "official": true
+    },
+    "Pyromorphite": {
+      "declaredCount": 567,
+      "verifiedCount": 567,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        49,
+        80,
+        90,
+        110,
+        114,
+        115,
+        124,
+        132,
+        135,
+        138,
+        139,
+        143
+      ],
+      "official": true
+    },
+    "Rhodochrosite": {
+      "declaredCount": 546,
+      "verifiedCount": 546,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        68,
+        91,
+        94,
+        116,
+        137,
+        143
+      ],
+      "official": true
+    },
+    "Rhodonite": {
+      "declaredCount": 252,
+      "verifiedCount": 252,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        11,
+        83,
+        86,
+        92,
+        106,
+        120,
+        121,
+        122,
+        127,
+        128,
+        137,
+        147
+      ],
+      "official": true
+    },
+    "RockCrystal": {
+      "declaredCount": 148,
+      "verifiedCount": 148,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        108,
+        111,
+        129,
+        134,
+        137,
+        140,
+        142,
+        146
+      ],
+      "official": true
+    },
+    "RoseQuartz": {
+      "declaredCount": 148,
+      "verifiedCount": 148,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        96,
+        111,
+        114
+      ],
+      "official": true
+    },
+    "Rutile": {
+      "declaredCount": 458,
+      "verifiedCount": 458,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        71,
+        84,
+        86,
+        92,
+        101,
+        114,
+        124,
+        133,
+        143,
+        146
+      ],
+      "official": true
+    },
+    "SatinSpar": {
+      "declaredCount": 62,
+      "verifiedCount": 62,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        40,
+        46,
+        49,
+        53,
+        61
+      ],
+      "official": true
+    },
+    "Selenite": {
+      "declaredCount": 152,
+      "verifiedCount": 152,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        83,
+        85,
+        86,
+        104,
+        113,
+        117,
+        127,
+        140,
+        143
+      ],
+      "official": true
+    },
+    "Siderite": {
+      "declaredCount": 150,
+      "verifiedCount": 150,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        70,
+        77,
+        86,
+        87,
+        90,
+        95,
+        96,
+        99,
+        103,
+        114,
+        117,
+        120,
+        122,
+        138,
+        145,
+        146,
+        147
+      ],
+      "official": true
+    },
+    "Silver": {
+      "declaredCount": 150,
+      "verifiedCount": 150,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        37,
+        68,
+        75,
+        76,
+        79,
+        97,
+        105,
+        108,
+        112,
+        120,
+        125,
+        137,
+        143
+      ],
+      "official": true
+    },
+    "SmokyQuartz": {
+      "declaredCount": 148,
+      "verifiedCount": 148,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        65,
+        68,
+        97,
+        103,
+        105,
+        110,
+        121,
+        140,
+        141,
+        142,
+        143,
+        145,
+        146
+      ],
+      "official": true
+    },
+    "Sodalite": {
+      "declaredCount": 204,
+      "verifiedCount": 204,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        1,
+        73,
+        74,
+        77,
+        80,
+        83,
+        85,
+        86,
+        88,
+        90,
+        92,
+        95,
+        113,
+        119,
+        140,
+        141,
+        143,
+        148
+      ],
+      "official": true
+    },
+    "Sphalerite": {
+      "declaredCount": 148,
+      "verifiedCount": 148,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        75,
+        79,
+        87,
+        95,
+        98,
+        103,
+        110,
+        115,
+        131,
+        133,
+        134
+      ],
+      "official": true
+    },
+    "Spodumene": {
+      "declaredCount": 393,
+      "verifiedCount": 393,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        22,
+        30,
+        32,
+        77,
+        89,
+        96,
+        97,
+        99,
+        105,
+        106,
+        107,
+        108,
+        120
+      ],
+      "official": true
+    },
+    "Staurolite": {
+      "declaredCount": 232,
+      "verifiedCount": 232,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        10,
+        29,
+        30,
+        40,
+        81,
+        85,
+        86,
+        91,
+        92,
+        95,
+        96,
+        98,
+        104,
+        105,
+        106,
+        108,
+        113,
+        114,
+        115,
+        116,
+        119,
+        120
+      ],
+      "official": true
+    },
+    "Stibnite": {
+      "declaredCount": 478,
+      "verifiedCount": 478,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        72,
+        80,
+        98,
+        99,
+        100,
+        114,
+        116,
+        131,
+        140,
+        146
+      ],
+      "official": true
+    },
+    "Stilbite": {
+      "declaredCount": 148,
+      "verifiedCount": 148,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        102,
+        128,
+        131,
+        147
+      ],
+      "official": true
+    },
+    "Sulfur": {
+      "declaredCount": 321,
+      "verifiedCount": 321,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        92,
+        103,
+        107,
+        110,
+        128,
+        131,
+        140,
+        146
+      ],
+      "official": true
+    },
+    "Talc": {
+      "declaredCount": 173,
+      "verifiedCount": 173,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        98,
+        107,
+        130,
+        147
+      ],
+      "official": true
+    },
+    "TigersEye": {
+      "declaredCount": 150,
+      "verifiedCount": 150,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        24,
+        78,
+        87,
+        89,
+        93,
+        99,
+        102,
+        104,
+        111,
+        114,
+        117,
+        118,
+        120,
+        127,
+        130,
+        131,
+        132,
+        138,
+        145,
+        147,
+        148
+      ],
+      "official": true
+    },
+    "Topaz": {
+      "declaredCount": 535,
+      "verifiedCount": 535,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        34,
+        83,
+        94,
+        109,
+        113,
+        119,
+        120,
+        122
+      ],
+      "official": true
+    },
+    "Tourmaline": {
+      "declaredCount": 150,
+      "verifiedCount": 150,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        13,
+        75,
+        76,
+        77,
+        88,
+        99,
+        107,
+        108,
+        117,
+        129
+      ],
+      "official": true
+    },
+    "Tremolite": {
+      "declaredCount": 228,
+      "verifiedCount": 228,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        15,
+        74,
+        77,
+        85,
+        89,
+        97,
+        109,
+        113,
+        114,
+        128,
+        134
+      ],
+      "official": true
+    },
+    "Turquoise": {
+      "declaredCount": 366,
+      "verifiedCount": 366,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        53,
+        75,
+        80,
+        82,
+        84,
+        89,
+        91,
+        97,
+        102,
+        114,
+        118,
+        119,
+        122,
+        137,
+        147
+      ],
+      "official": true
+    },
+    "Ulexite": {
+      "declaredCount": 189,
+      "verifiedCount": 189,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        25,
+        92,
+        93,
+        95,
+        97,
+        98,
+        99,
+        102,
+        104,
+        107,
+        118,
+        119,
+        128,
+        131,
+        134,
+        137,
+        140,
+        144
+      ],
+      "official": true
+    },
+    "Vanadinite": {
+      "declaredCount": 569,
+      "verifiedCount": 569,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        44,
+        54,
+        83,
+        92,
+        113,
+        120,
+        121,
+        123,
+        130,
+        131,
+        138,
+        144
+      ],
+      "official": true
+    },
+    "Willemite": {
+      "declaredCount": 313,
+      "verifiedCount": 313,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        17,
+        30,
+        32,
+        36,
+        43,
+        54,
+        83,
+        85,
+        86,
+        89,
+        93,
+        97,
+        98,
+        103,
+        105,
+        106,
+        107,
+        108,
+        111,
+        113,
+        115,
+        118,
+        122,
+        127,
+        128,
+        133,
+        138,
+        139,
+        143,
+        147,
+        148
+      ],
+      "official": true
+    },
+    "Wollastonite": {
+      "declaredCount": 150,
+      "verifiedCount": 150,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        12,
+        39,
+        77,
+        79,
+        82,
+        84,
+        87,
+        92,
+        96,
+        106,
+        108,
+        114,
+        123,
+        138,
+        143
+      ],
+      "official": true
+    },
+    "Zincite": {
+      "declaredCount": 217,
+      "verifiedCount": 217,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        4,
+        15,
+        18,
+        21,
+        22,
+        35,
+        37,
+        74,
+        75,
+        77,
+        79,
+        82,
+        84,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        94,
+        96,
+        97,
+        98,
+        99,
+        102,
+        105,
+        110,
+        111,
+        112,
+        113,
+        116,
+        133,
+        139,
+        142,
+        145,
+        146
+      ],
+      "official": true
+    },
+    "Zircon": {
+      "declaredCount": 294,
+      "verifiedCount": 294,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        99,
+        101,
+        125,
+        137,
+        148
+      ],
+      "official": true
+    },
+    "Apatite": {
+      "declaredCount": 155,
+      "verifiedCount": 155,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        11,
+        80,
+        81,
+        85,
+        86,
+        98,
+        110,
+        117,
+        119
+      ],
+      "official": false
+    }
+  },
+  "rocks": {
+    "Amphibolite": {
+      "declaredCount": 68,
+      "verifiedCount": 68,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        0,
+        1,
+        6,
+        9,
+        10,
+        12,
+        15,
+        17,
+        18,
+        20,
+        22
+      ],
+      "official": true
+    },
+    "Andesite": {
+      "declaredCount": 50,
+      "verifiedCount": 50,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        0,
+        1,
+        3,
+        49
+      ],
+      "official": true
+    },
+    "Anthracite": {
+      "declaredCount": 60,
+      "verifiedCount": 60,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        2,
+        4,
+        7,
+        9,
+        10,
+        13
+      ],
+      "official": true
+    },
+    "Arkose": {
+      "declaredCount": 55,
+      "verifiedCount": 55,
+      "missingIndexes": [],
+      "oversizedIndexes": [],
+      "official": true
+    },
+    "BandedIronFormation": {
+      "declaredCount": 59,
+      "verifiedCount": 59,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        15,
+        18,
+        22,
+        29,
+        30,
+        36,
+        52,
+        53,
+        57
+      ],
+      "official": true
+    },
+    "Basalt": {
+      "declaredCount": 50,
+      "verifiedCount": 50,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        11,
+        12,
+        15,
+        16,
+        18,
+        20,
+        22,
+        23,
+        25,
+        27,
+        30,
+        32,
+        33
+      ],
+      "official": true
+    },
+    "Bauxite": {
+      "declaredCount": 100,
+      "verifiedCount": 100,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        6,
+        14,
+        15,
+        18,
+        23,
+        24,
+        27,
+        31,
+        33,
+        38,
+        40,
+        45,
+        46,
+        50,
+        51,
+        54,
+        58,
+        59
+      ],
+      "official": true
+    },
+    "Bituminous": {
+      "declaredCount": 40,
+      "verifiedCount": 40,
+      "missingIndexes": [],
+      "oversizedIndexes": [],
+      "official": true
+    },
+    "Breccia": {
+      "declaredCount": 75,
+      "verifiedCount": 75,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        0,
+        1,
+        4,
+        7,
+        9,
+        10,
+        12,
+        14,
+        15,
+        17,
+        18,
+        19,
+        20
+      ],
+      "official": true
+    },
+    "Chalk": {
+      "declaredCount": 50,
+      "verifiedCount": 50,
+      "missingIndexes": [],
+      "oversizedIndexes": [],
+      "official": true
+    },
+    "Chert": {
+      "declaredCount": 70,
+      "verifiedCount": 70,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        2,
+        5,
+        6,
+        9,
+        10,
+        11,
+        21,
+        23,
+        25,
+        26,
+        27,
+        28,
+        32,
+        65,
+        67
+      ],
+      "official": true
+    },
+    "Conglomerate": {
+      "declaredCount": 60,
+      "verifiedCount": 60,
+      "missingIndexes": [],
+      "oversizedIndexes": [],
+      "official": true
+    },
+    "Coquina": {
+      "declaredCount": 40,
+      "verifiedCount": 40,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        15,
+        24,
+        28,
+        32,
+        35
+      ],
+      "official": true
+    },
+    "Diatomite": {
+      "declaredCount": 50,
+      "verifiedCount": 50,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        9,
+        13,
+        15,
+        19,
+        20,
+        33,
+        34,
+        35,
+        40
+      ],
+      "official": true
+    },
+    "Diorite": {
+      "declaredCount": 48,
+      "verifiedCount": 48,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        1,
+        6,
+        7
+      ],
+      "official": true
+    },
+    "Dolostone": {
+      "declaredCount": 70,
+      "verifiedCount": 70,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        1,
+        4,
+        5,
+        16,
+        20,
+        21,
+        29,
+        39,
+        40,
+        41,
+        42,
+        51
+      ],
+      "official": true
+    },
+    "FossilLimestone": {
+      "declaredCount": 50,
+      "verifiedCount": 50,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        0,
+        1,
+        13,
+        22,
+        23,
+        24,
+        25,
+        38,
+        39
+      ],
+      "official": true
+    },
+    "Gabbro": {
+      "declaredCount": 50,
+      "verifiedCount": 50,
+      "missingIndexes": [],
+      "oversizedIndexes": [],
+      "official": true
+    },
+    "GarnetSchist": {
+      "declaredCount": 60,
+      "verifiedCount": 60,
+      "missingIndexes": [],
+      "oversizedIndexes": [],
+      "official": true
+    },
+    "Gneiss": {
+      "declaredCount": 75,
+      "verifiedCount": 75,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        0,
+        6,
+        40,
+        41,
+        42,
+        44
+      ],
+      "official": true
+    },
+    "Granite": {
+      "declaredCount": 75,
+      "verifiedCount": 75,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        0,
+        6,
+        8,
+        9,
+        13,
+        15,
+        16,
+        18,
+        19,
+        20,
+        22,
+        24,
+        25,
+        26,
+        28,
+        29,
+        30,
+        31,
+        36,
+        37,
+        39
+      ],
+      "official": true
+    },
+    "Greywacke": {
+      "declaredCount": 55,
+      "verifiedCount": 55,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        2,
+        3,
+        4,
+        5,
+        7,
+        9,
+        11,
+        14,
+        19,
+        20,
+        42,
+        43,
+        49
+      ],
+      "official": true
+    },
+    "Lignite": {
+      "declaredCount": 50,
+      "verifiedCount": 50,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        2,
+        6,
+        8
+      ],
+      "official": true
+    },
+    "Marble": {
+      "declaredCount": 44,
+      "verifiedCount": 44,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        16
+      ],
+      "official": true
+    },
+    "MicaSchist": {
+      "declaredCount": 36,
+      "verifiedCount": 36,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        0,
+        2,
+        11,
+        14
+      ],
+      "official": true
+    },
+    "Obsidian": {
+      "declaredCount": 50,
+      "verifiedCount": 50,
+      "missingIndexes": [],
+      "oversizedIndexes": [],
+      "official": true
+    },
+    "OoliticLimestone": {
+      "declaredCount": 50,
+      "verifiedCount": 50,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        11,
+        18,
+        30,
+        33
+      ],
+      "official": true
+    },
+    "Pegmatite": {
+      "declaredCount": 50,
+      "verifiedCount": 50,
+      "missingIndexes": [],
+      "oversizedIndexes": [],
+      "official": true
+    },
+    "Peridotite": {
+      "declaredCount": 50,
+      "verifiedCount": 50,
+      "missingIndexes": [],
+      "oversizedIndexes": [],
+      "official": true
+    },
+    "Phyllite": {
+      "declaredCount": 39,
+      "verifiedCount": 39,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        1
+      ],
+      "official": true
+    },
+    "Pumice": {
+      "declaredCount": 50,
+      "verifiedCount": 50,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        17,
+        19,
+        25,
+        29,
+        37
+      ],
+      "official": true
+    },
+    "QuartzSandstone": {
+      "declaredCount": 20,
+      "verifiedCount": 20,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        5,
+        6,
+        7,
+        9,
+        10,
+        19
+      ],
+      "official": true
+    },
+    "Quartzite": {
+      "declaredCount": 60,
+      "verifiedCount": 60,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        14,
+        19,
+        43,
+        54
+      ],
+      "official": true
+    },
+    "Rhyolite": {
+      "declaredCount": 50,
+      "verifiedCount": 50,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        0,
+        2,
+        3,
+        6,
+        7,
+        9,
+        13,
+        26
+      ],
+      "official": true
+    },
+    "Scoria": {
+      "declaredCount": 50,
+      "verifiedCount": 50,
+      "missingIndexes": [],
+      "oversizedIndexes": [],
+      "official": true
+    },
+    "Serpentinite": {
+      "declaredCount": 80,
+      "verifiedCount": 80,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        1,
+        2,
+        4,
+        6,
+        8,
+        12,
+        13,
+        14,
+        17,
+        18,
+        19,
+        21
+      ],
+      "official": true
+    },
+    "Shale": {
+      "declaredCount": 60,
+      "verifiedCount": 60,
+      "missingIndexes": [],
+      "oversizedIndexes": [],
+      "official": true
+    },
+    "Siltstone": {
+      "declaredCount": 65,
+      "verifiedCount": 52,
+      "missingIndexes": [
+        32,
+        42,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64
+      ],
+      "oversizedIndexes": [
+        0,
+        3,
+        6,
+        9,
+        12,
+        14,
+        15,
+        17,
+        18,
+        30,
+        37,
+        47,
+        52
+      ],
+      "official": true
+    },
+    "Slate": {
+      "declaredCount": 75,
+      "verifiedCount": 75,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        10,
+        19,
+        21,
+        25,
+        27,
+        35,
+        57
+      ],
+      "official": true
+    },
+    "Syenite": {
+      "declaredCount": 50,
+      "verifiedCount": 50,
+      "missingIndexes": [],
+      "oversizedIndexes": [],
+      "official": true
+    },
+    "TalcSchistSoapstone": {
+      "declaredCount": 30,
+      "verifiedCount": 30,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        1,
+        12,
+        15,
+        17,
+        21
+      ],
+      "official": true
+    },
+    "Travertine": {
+      "declaredCount": 50,
+      "verifiedCount": 50,
+      "missingIndexes": [],
+      "oversizedIndexes": [
+        2,
+        3,
+        6,
+        8,
+        10,
+        13,
+        17,
+        18,
+        23,
+        24,
+        25,
+        27,
+        29,
+        30,
+        31,
+        35
+      ],
+      "official": true
+    },
+    "Tuff": {
+      "declaredCount": 50,
+      "verifiedCount": 50,
+      "missingIndexes": [],
+      "oversizedIndexes": [],
+      "official": true
+    },
+    "TuffBreccia": {
+      "declaredCount": 7,
+      "verifiedCount": 7,
+      "missingIndexes": [],
+      "oversizedIndexes": [],
+      "official": true
+    }
+  }
+}

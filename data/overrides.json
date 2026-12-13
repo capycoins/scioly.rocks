@@ -1,0 +1,5 @@
+{
+  "schemaVersion": 1,
+  "description": "Explicit, sourced corrections to scioly.rocks fields. Survives data:import re-runs.",
+  "entries": []
+}

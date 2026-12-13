@@ -1,0 +1,1452 @@
+[
+  {
+    "id": "Amphibolite",
+    "name": "Amphibolite",
+    "slug": "Amphibolite",
+    "folder": "Amphibolite",
+    "aliases": [],
+    "count": 68,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Metamorphic (foliated)",
+    "topClass": "Metamorphic",
+    "texture": "Medium to coarse, amphibole-rich",
+    "grainSize": "",
+    "sorting": "",
+    "rounding": "",
+    "composition": "Hornblende + plagioclase",
+    "protolith": "Basalt or gabbro",
+    "environment": "",
+    "keyCues": [
+      "Dark, dense; amphibole rich",
+      "Weak foliation or lineation",
+      "Medium to coarse crystals"
+    ],
+    "diagnosticTests": [
+      "No acid fizz",
+      "Heavy for its size"
+    ],
+    "notes": "Dark, dense; may show weak foliation.",
+    "typoSafeForms": [
+      "amphibolite"
+    ]
+  },
+  {
+    "id": "Andesite",
+    "name": "Andesite",
+    "slug": "Andesite",
+    "folder": "Andesite",
+    "aliases": [],
+    "count": 50,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Igneous (extrusive, intermediate)",
+    "topClass": "Igneous",
+    "texture": "Aphanitic to porphyritic",
+    "grainSize": "",
+    "sorting": "",
+    "rounding": "",
+    "composition": "Plagioclase + amphibole/pyroxene",
+    "protolith": "",
+    "environment": "Volcanic arcs",
+    "keyCues": [
+      "Intermediate gray color",
+      "Aphanitic to porphyritic",
+      "Plagioclase phenocrysts"
+    ],
+    "diagnosticTests": [
+      "No acid fizz",
+      "Fine grained"
+    ],
+    "notes": "Intermediate volcanic rock; lighter than basalt.",
+    "typoSafeForms": [
+      "andesite"
+    ]
+  },
+  {
+    "id": "Anthracite",
+    "name": "Anthracite",
+    "slug": "Anthracite",
+    "folder": "Anthracite",
+    "aliases": [
+      "Anthracite Coal"
+    ],
+    "count": 60,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Metamorphic (non-foliated)",
+    "topClass": "Metamorphic",
+    "texture": "Very fine, shiny",
+    "grainSize": "",
+    "sorting": "",
+    "rounding": "",
+    "composition": "Mostly carbon",
+    "protolith": "Bituminous coal",
+    "environment": "",
+    "keyCues": [
+      "Hard, shiny black",
+      "Conchoidal to splintery fracture",
+      "Clean, high-grade coal"
+    ],
+    "diagnosticTests": [
+      "Low smudge",
+      "No acid fizz"
+    ],
+    "notes": "Hard, glossy; highest grade coal.",
+    "typoSafeForms": [
+      "anthracite",
+      "anthracitecoal"
+    ]
+  },
+  {
+    "id": "Arkose",
+    "name": "Arkose",
+    "slug": "Arkose",
+    "folder": "Arkose",
+    "aliases": [],
+    "count": 55,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Sedimentary (clastic sandstone)",
+    "topClass": "Sedimentary",
+    "texture": "Coarse, feldspar-rich",
+    "grainSize": "Sand",
+    "sorting": "Moderately sorted",
+    "rounding": "",
+    "composition": "Quartz + feldspar",
+    "protolith": "",
+    "environment": "Alluvial fans, near granitic sources",
+    "keyCues": [
+      "Pink feldspar grains",
+      "Coarse sandstone",
+      "Feldspar rich"
+    ],
+    "diagnosticTests": [
+      "Grains feel sandy",
+      "No acid fizz"
+    ],
+    "notes": "Pinkish sandstone with abundant feldspar.",
+    "typoSafeForms": [
+      "arkose"
+    ]
+  },
+  {
+    "id": "BandedIronFormation",
+    "name": "Banded Iron Formation",
+    "slug": "BandedIronFormation",
+    "folder": "BandedIronFormation",
+    "aliases": [
+      "BIF",
+      "Banded-Iron Formation"
+    ],
+    "count": 59,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Sedimentary (chemical)",
+    "topClass": "Sedimentary",
+    "texture": "Banded layers",
+    "grainSize": "",
+    "sorting": "",
+    "rounding": "",
+    "composition": "Iron oxides + chert",
+    "protolith": "",
+    "environment": "Precambrian marine basins",
+    "keyCues": [
+      "Red and gray banding",
+      "Iron rich layers",
+      "Hard and dense"
+    ],
+    "diagnosticTests": [
+      "Often magnetic",
+      "No acid fizz"
+    ],
+    "notes": "Alternating red and gray bands.",
+    "typoSafeForms": [
+      "bandedironformation"
+    ]
+  },
+  {
+    "id": "Basalt",
+    "name": "Basalt",
+    "slug": "Basalt",
+    "folder": "Basalt",
+    "aliases": [],
+    "count": 50,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Igneous (extrusive, mafic)",
+    "topClass": "Igneous",
+    "texture": "Aphanitic; may be vesicular",
+    "grainSize": "",
+    "sorting": "",
+    "rounding": "",
+    "composition": "Plagioclase + pyroxene, with or without olivine",
+    "protolith": "",
+    "environment": "Oceanic crust, lava flows",
+    "keyCues": [
+      "Dark, fine grained",
+      "Mafic",
+      "May be vesicular"
+    ],
+    "diagnosticTests": [
+      "No acid fizz",
+      "Fine grained"
+    ],
+    "notes": "Dark, fine-grained.",
+    "typoSafeForms": [
+      "basalt"
+    ]
+  },
+  {
+    "id": "Bauxite",
+    "name": "Bauxite",
+    "slug": "Bauxite",
+    "folder": "Bauxite",
+    "aliases": [],
+    "count": 100,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Sedimentary (residual)",
+    "topClass": "Sedimentary",
+    "texture": "Earthy, pisolitic",
+    "grainSize": "",
+    "sorting": "",
+    "rounding": "",
+    "composition": "Aluminum oxides/hydroxides",
+    "protolith": "",
+    "environment": "Intense tropical weathering",
+    "keyCues": [
+      "Earthy, pisolitic texture",
+      "Reddish brown",
+      "Lightweight"
+    ],
+    "diagnosticTests": [
+      "Soft; scratches with knife",
+      "No acid fizz"
+    ],
+    "notes": "Primary aluminum ore; often reddish.",
+    "typoSafeForms": []
+  },
+  {
+    "id": "Bituminous",
+    "name": "Bituminous",
+    "slug": "Bituminous",
+    "folder": "Bituminous",
+    "aliases": [
+      "Bituminous Coal"
+    ],
+    "count": 40,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Sedimentary (organic)",
+    "topClass": "Sedimentary",
+    "texture": "Layered coal",
+    "grainSize": "",
+    "sorting": "",
+    "rounding": "",
+    "composition": "Carbon-rich organic matter",
+    "protolith": "",
+    "environment": "Swampy basins",
+    "keyCues": [
+      "Black coal with banding",
+      "Smudges fingers",
+      "Dull to shiny"
+    ],
+    "diagnosticTests": [
+      "Leaves black streak",
+      "No acid fizz"
+    ],
+    "notes": "Dull to shiny black coal.",
+    "typoSafeForms": [
+      "bituminous",
+      "bituminouscoal"
+    ]
+  },
+  {
+    "id": "Breccia",
+    "name": "Breccia",
+    "slug": "Breccia",
+    "folder": "Breccia",
+    "aliases": [],
+    "count": 75,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Sedimentary (clastic)",
+    "topClass": "Sedimentary",
+    "texture": "Angular clasts",
+    "grainSize": "Gravel",
+    "sorting": "",
+    "rounding": "Angular",
+    "composition": "Rock fragments in finer matrix",
+    "protolith": "",
+    "environment": "Alluvial fans, fault zones",
+    "keyCues": [
+      "Angular clasts",
+      "Poorly sorted",
+      "Clastic texture"
+    ],
+    "diagnosticTests": [
+      "Clasts are angular",
+      "No acid fizz"
+    ],
+    "notes": "Looks like angular conglomerate.",
+    "typoSafeForms": [
+      "breccia"
+    ]
+  },
+  {
+    "id": "Chalk",
+    "name": "Chalk",
+    "slug": "Chalk",
+    "folder": "Chalk",
+    "aliases": [],
+    "count": 50,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Sedimentary (biochemical limestone)",
+    "topClass": "Sedimentary",
+    "texture": "Very fine, powdery",
+    "grainSize": "",
+    "sorting": "",
+    "rounding": "",
+    "composition": "Calcite microfossils",
+    "protolith": "",
+    "environment": "Marine",
+    "keyCues": [
+      "Soft, white",
+      "Powdery",
+      "Fizzes strongly in acid"
+    ],
+    "diagnosticTests": [
+      "Strong acid fizz",
+      "Scratches with fingernail"
+    ],
+    "notes": "Soft, white; composed of coccoliths.",
+    "typoSafeForms": []
+  },
+  {
+    "id": "Chert",
+    "name": "Chert",
+    "slug": "Chert",
+    "folder": "Chert",
+    "aliases": [],
+    "count": 70,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Sedimentary (chemical/biochemical)",
+    "topClass": "Sedimentary",
+    "texture": "Cryptocrystalline",
+    "grainSize": "",
+    "sorting": "",
+    "rounding": "",
+    "composition": "Microcrystalline quartz",
+    "protolith": "",
+    "environment": "Marine silica deposition",
+    "keyCues": [
+      "Hard, dense",
+      "Conchoidal fracture",
+      "Waxy luster"
+    ],
+    "diagnosticTests": [
+      "Scratches glass",
+      "No acid fizz"
+    ],
+    "notes": "Hard; conchoidal fracture.",
+    "typoSafeForms": []
+  },
+  {
+    "id": "Conglomerate",
+    "name": "Conglomerate",
+    "slug": "Conglomerate",
+    "folder": "Conglomerate",
+    "aliases": [],
+    "count": 60,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Sedimentary (clastic)",
+    "topClass": "Sedimentary",
+    "texture": "Rounded clasts",
+    "grainSize": "Gravel",
+    "sorting": "",
+    "rounding": "Rounded",
+    "composition": "Pebbles in sand/silt matrix",
+    "protolith": "",
+    "environment": "High-energy rivers, beaches",
+    "keyCues": [
+      "Rounded pebbles",
+      "Poorly sorted",
+      "Clastic texture"
+    ],
+    "diagnosticTests": [
+      "Clasts are rounded",
+      "No acid fizz"
+    ],
+    "notes": "Rounded pebbles cemented.",
+    "typoSafeForms": [
+      "conglomerate"
+    ]
+  },
+  {
+    "id": "Coquina",
+    "name": "Coquina",
+    "slug": "Coquina",
+    "folder": "Coquina",
+    "aliases": [],
+    "count": 40,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Sedimentary (bioclastic limestone)",
+    "topClass": "Sedimentary",
+    "texture": "Fragmental shells",
+    "grainSize": "",
+    "sorting": "",
+    "rounding": "",
+    "composition": "Shell fragments (calcite/aragonite)",
+    "protolith": "",
+    "environment": "Shallow marine",
+    "keyCues": [
+      "Visible shell fragments",
+      "Porous",
+      "Fizzes in acid"
+    ],
+    "diagnosticTests": [
+      "Strong acid fizz",
+      "Shell fragments visible"
+    ],
+    "notes": "Visible shell pieces; poorly cemented.",
+    "typoSafeForms": [
+      "coquina"
+    ]
+  },
+  {
+    "id": "Diatomite",
+    "name": "Diatomite",
+    "slug": "Diatomite",
+    "folder": "Diatomite",
+    "aliases": [],
+    "count": 50,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Sedimentary (biochemical)",
+    "topClass": "Sedimentary",
+    "texture": "Soft, powdery",
+    "grainSize": "",
+    "sorting": "",
+    "rounding": "",
+    "composition": "Silica from diatom frustules",
+    "protolith": "",
+    "environment": "Lakes or marine",
+    "keyCues": [
+      "Very light",
+      "Powdery feel",
+      "Fine grained"
+    ],
+    "diagnosticTests": [
+      "Soft; scratches easily",
+      "No acid fizz"
+    ],
+    "notes": "Very light; chalky feel.",
+    "typoSafeForms": [
+      "diatomite"
+    ]
+  },
+  {
+    "id": "Diorite",
+    "name": "Diorite",
+    "slug": "Diorite",
+    "folder": "Diorite",
+    "aliases": [],
+    "count": 48,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Igneous (intrusive, intermediate)",
+    "topClass": "Igneous",
+    "texture": "Phaneritic",
+    "grainSize": "",
+    "sorting": "",
+    "rounding": "",
+    "composition": "Plagioclase + hornblende/biotite",
+    "protolith": "",
+    "environment": "Plutonic",
+    "keyCues": [
+      "Salt-and-pepper look",
+      "Coarse grained",
+      "Intermediate"
+    ],
+    "diagnosticTests": [
+      "No acid fizz",
+      "Visible crystals"
+    ],
+    "notes": "Salt-and-pepper appearance.",
+    "typoSafeForms": []
+  },
+  {
+    "id": "Dolostone",
+    "name": "Dolostone",
+    "slug": "Dolostone",
+    "folder": "Dolostone",
+    "aliases": [],
+    "count": 70,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Sedimentary (chemical)",
+    "topClass": "Sedimentary",
+    "texture": "Crystalline",
+    "grainSize": "",
+    "sorting": "",
+    "rounding": "",
+    "composition": "Dolomite mineral",
+    "protolith": "",
+    "environment": "Evaporitic/marine",
+    "keyCues": [
+      "Crystalline carbonate",
+      "Tan to gray",
+      "Weak acid reaction"
+    ],
+    "diagnosticTests": [
+      "Weak fizz in cold acid",
+      "Powder fizzes more"
+    ],
+    "notes": "Fizzes weakly in cold HCl (powder helps).",
+    "typoSafeForms": [
+      "dolostone"
+    ]
+  },
+  {
+    "id": "FossilLimestone",
+    "name": "Fossil Limestone",
+    "slug": "FossilLimestone",
+    "folder": "FossilLimestone",
+    "aliases": [
+      "Fossiliferous Limestone"
+    ],
+    "count": 50,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Sedimentary (biochemical limestone)",
+    "topClass": "Sedimentary",
+    "texture": "Fossiliferous",
+    "grainSize": "",
+    "sorting": "",
+    "rounding": "",
+    "composition": "Calcite with fossils",
+    "protolith": "",
+    "environment": "Marine",
+    "keyCues": [
+      "Visible fossils",
+      "Carbonate rock",
+      "Fizzes in acid"
+    ],
+    "diagnosticTests": [
+      "Strong acid fizz",
+      "Fossils visible"
+    ],
+    "notes": "Visible fossils in limestone.",
+    "typoSafeForms": [
+      "fossiliferouslimestone",
+      "fossillimestone"
+    ]
+  },
+  {
+    "id": "Gabbro",
+    "name": "Gabbro",
+    "slug": "Gabbro",
+    "folder": "Gabbro",
+    "aliases": [],
+    "count": 50,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Igneous (intrusive, mafic)",
+    "topClass": "Igneous",
+    "texture": "Phaneritic",
+    "grainSize": "",
+    "sorting": "",
+    "rounding": "",
+    "composition": "Plagioclase + pyroxene, with or without olivine",
+    "protolith": "",
+    "environment": "Oceanic crust, plutonic",
+    "keyCues": [
+      "Dark, coarse grained",
+      "Mafic minerals",
+      "Heavy"
+    ],
+    "diagnosticTests": [
+      "No acid fizz",
+      "Visible crystals"
+    ],
+    "notes": "Coarse-grained basalt equivalent.",
+    "typoSafeForms": [
+      "gabbro"
+    ]
+  },
+  {
+    "id": "GarnetSchist",
+    "name": "Garnet Schist",
+    "slug": "GarnetSchist",
+    "folder": "GarnetSchist",
+    "aliases": [],
+    "count": 60,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Metamorphic (foliated)",
+    "topClass": "Metamorphic",
+    "texture": "Schistose with garnet",
+    "grainSize": "",
+    "sorting": "",
+    "rounding": "",
+    "composition": "Micas + garnet with or without quartz",
+    "protolith": "Shale or mudstone",
+    "environment": "",
+    "keyCues": [
+      "Foliated, shiny mica",
+      "Visible garnet crystals",
+      "Schistose texture"
+    ],
+    "diagnosticTests": [
+      "Garnet visible",
+      "Foliation pronounced"
+    ],
+    "notes": "Foliated with visible garnet crystals.",
+    "typoSafeForms": [
+      "garnetschist"
+    ]
+  },
+  {
+    "id": "Gneiss",
+    "name": "Gneiss",
+    "slug": "Gneiss",
+    "folder": "Gneiss",
+    "aliases": [],
+    "count": 75,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Metamorphic (foliated)",
+    "topClass": "Metamorphic",
+    "texture": "Gneissic banding",
+    "grainSize": "",
+    "sorting": "",
+    "rounding": "",
+    "composition": "Quartz + feldspar + mica",
+    "protolith": "Granite or sedimentary rocks",
+    "environment": "",
+    "keyCues": [
+      "Light/dark banding",
+      "Coarse grained",
+      "Foliated"
+    ],
+    "diagnosticTests": [
+      "Banded layers",
+      "No acid fizz"
+    ],
+    "notes": "Light and dark banding; coarse.",
+    "typoSafeForms": [
+      "gneiss"
+    ]
+  },
+  {
+    "id": "Granite",
+    "name": "Granite",
+    "slug": "Granite",
+    "folder": "Granite",
+    "aliases": [],
+    "count": 75,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Igneous (intrusive, felsic)",
+    "topClass": "Igneous",
+    "texture": "Phaneritic",
+    "grainSize": "",
+    "sorting": "",
+    "rounding": "",
+    "composition": "Quartz + feldspar + mica",
+    "protolith": "",
+    "environment": "Plutonic",
+    "keyCues": [
+      "Light colored, coarse",
+      "Quartz + feldspar",
+      "Speckled"
+    ],
+    "diagnosticTests": [
+      "No acid fizz",
+      "Visible quartz"
+    ],
+    "notes": "Light-colored, coarse-grained.",
+    "typoSafeForms": []
+  },
+  {
+    "id": "Greywacke",
+    "name": "Greywacke",
+    "slug": "Greywacke",
+    "folder": "Greywacke",
+    "aliases": [],
+    "count": 55,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Sedimentary (clastic sandstone)",
+    "topClass": "Sedimentary",
+    "texture": "Poorly sorted, matrix-rich",
+    "grainSize": "Sand",
+    "sorting": "Poorly sorted",
+    "rounding": "",
+    "composition": "Quartz + rock fragments + clay",
+    "protolith": "",
+    "environment": "Turbidites, deep marine",
+    "keyCues": [
+      "Dark, muddy sandstone",
+      "Poorly sorted",
+      "Matrix rich"
+    ],
+    "diagnosticTests": [
+      "Sand grains in clay matrix",
+      "No acid fizz"
+    ],
+    "notes": "Dark, muddy sandstone.",
+    "typoSafeForms": [
+      "greywacke"
+    ]
+  },
+  {
+    "id": "Lignite",
+    "name": "Lignite",
+    "slug": "Lignite",
+    "folder": "Lignite",
+    "aliases": [
+      "Lignite Coal"
+    ],
+    "count": 50,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Sedimentary (organic)",
+    "topClass": "Sedimentary",
+    "texture": "Brown, crumbly coal",
+    "grainSize": "",
+    "sorting": "",
+    "rounding": "",
+    "composition": "Carbon-rich organic matter",
+    "protolith": "",
+    "environment": "Swampy basins",
+    "keyCues": [
+      "Brown coal",
+      "Crumbly",
+      "Low grade"
+    ],
+    "diagnosticTests": [
+      "Leaves brown streak",
+      "No acid fizz"
+    ],
+    "notes": "Low-grade coal.",
+    "typoSafeForms": [
+      "lignitecoal"
+    ]
+  },
+  {
+    "id": "Marble",
+    "name": "Marble",
+    "slug": "Marble",
+    "folder": "Marble",
+    "aliases": [],
+    "count": 44,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Metamorphic (non-foliated)",
+    "topClass": "Metamorphic",
+    "texture": "Crystalline",
+    "grainSize": "",
+    "sorting": "",
+    "rounding": "",
+    "composition": "Calcite or dolomite",
+    "protolith": "Limestone or dolostone",
+    "environment": "",
+    "keyCues": [
+      "Crystalline carbonate",
+      "Sugary texture",
+      "Fizzes in acid"
+    ],
+    "diagnosticTests": [
+      "Strong acid fizz",
+      "Scratches with knife"
+    ],
+    "notes": "Fizzes with HCl; sugary texture.",
+    "typoSafeForms": [
+      "marble"
+    ]
+  },
+  {
+    "id": "MicaSchist",
+    "name": "Mica Schist",
+    "slug": "MicaSchist",
+    "folder": "MicaSchist",
+    "aliases": [],
+    "count": 36,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Metamorphic (foliated)",
+    "topClass": "Metamorphic",
+    "texture": "Schistose, shiny",
+    "grainSize": "",
+    "sorting": "",
+    "rounding": "",
+    "composition": "Muscovite/biotite + quartz",
+    "protolith": "Shale or mudstone",
+    "environment": "",
+    "keyCues": [
+      "Shiny mica sheets",
+      "Foliated",
+      "Medium to coarse"
+    ],
+    "diagnosticTests": [
+      "Mica sheen",
+      "Foliation easy to split"
+    ],
+    "notes": "Shiny foliation from micas.",
+    "typoSafeForms": [
+      "micaschist"
+    ]
+  },
+  {
+    "id": "Obsidian",
+    "name": "Obsidian",
+    "slug": "Obsidian",
+    "folder": "Obsidian",
+    "aliases": [],
+    "count": 50,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Igneous (extrusive, felsic)",
+    "topClass": "Igneous",
+    "texture": "Glassy",
+    "grainSize": "",
+    "sorting": "",
+    "rounding": "",
+    "composition": "Volcanic glass (silica-rich)",
+    "protolith": "",
+    "environment": "Rapidly cooled lava",
+    "keyCues": [
+      "Glassy, black",
+      "Conchoidal fracture",
+      "No crystals"
+    ],
+    "diagnosticTests": [
+      "Sharp conchoidal fracture",
+      "No acid fizz"
+    ],
+    "notes": "Conchoidal fracture; no crystals.",
+    "typoSafeForms": [
+      "obsidian"
+    ]
+  },
+  {
+    "id": "OoliticLimestone",
+    "name": "Oolitic Limestone",
+    "slug": "OoliticLimestone",
+    "folder": "OoliticLimestone",
+    "aliases": [],
+    "count": 50,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Sedimentary (chemical/biochemical limestone)",
+    "topClass": "Sedimentary",
+    "texture": "Oolitic (small spheres)",
+    "grainSize": "",
+    "sorting": "",
+    "rounding": "",
+    "composition": "Calcite ooids",
+    "protolith": "",
+    "environment": "Warm, shallow marine",
+    "keyCues": [
+      "Tiny ooids",
+      "Carbonate rock",
+      "Fizzes in acid"
+    ],
+    "diagnosticTests": [
+      "Strong acid fizz",
+      "Ooids visible"
+    ],
+    "notes": "Looks like fish eggs.",
+    "typoSafeForms": [
+      "ooliticlimestone"
+    ]
+  },
+  {
+    "id": "Pegmatite",
+    "name": "Pegmatite",
+    "slug": "Pegmatite",
+    "folder": "Pegmatite",
+    "aliases": [],
+    "count": 50,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Igneous (intrusive, felsic)",
+    "topClass": "Igneous",
+    "texture": "Pegmatitic (very coarse)",
+    "grainSize": "",
+    "sorting": "",
+    "rounding": "",
+    "composition": "Quartz + feldspar + mica",
+    "protolith": "",
+    "environment": "Late-stage granitic intrusions",
+    "keyCues": [
+      "Very coarse crystals",
+      "Granite-like",
+      "Feldspar + quartz"
+    ],
+    "diagnosticTests": [
+      "Very large crystals",
+      "No acid fizz"
+    ],
+    "notes": "Extremely large crystals.",
+    "typoSafeForms": []
+  },
+  {
+    "id": "Peridotite",
+    "name": "Peridotite",
+    "slug": "Peridotite",
+    "folder": "Peridotite",
+    "aliases": [],
+    "count": 50,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Igneous (intrusive, ultramafic)",
+    "topClass": "Igneous",
+    "texture": "Phaneritic",
+    "grainSize": "",
+    "sorting": "",
+    "rounding": "",
+    "composition": "Olivine + pyroxene",
+    "protolith": "",
+    "environment": "Upper mantle",
+    "keyCues": [
+      "Greenish, ultramafic",
+      "Olivine rich",
+      "Dense"
+    ],
+    "diagnosticTests": [
+      "No acid fizz",
+      "Olivine grains visible"
+    ],
+    "notes": "Greenish, dense.",
+    "typoSafeForms": [
+      "peridotite"
+    ]
+  },
+  {
+    "id": "Phyllite",
+    "name": "Phyllite",
+    "slug": "Phyllite",
+    "folder": "Phyllite",
+    "aliases": [],
+    "count": 39,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Metamorphic (foliated)",
+    "topClass": "Metamorphic",
+    "texture": "Phyllitic sheen",
+    "grainSize": "",
+    "sorting": "",
+    "rounding": "",
+    "composition": "Fine micas + quartz",
+    "protolith": "Shale",
+    "environment": "",
+    "keyCues": [
+      "Silky sheen",
+      "Fine foliation",
+      "Wavy surfaces"
+    ],
+    "diagnosticTests": [
+      "Sheen from tiny micas",
+      "Foliation finer than schist"
+    ],
+    "notes": "Silky sheen; between slate and schist.",
+    "typoSafeForms": []
+  },
+  {
+    "id": "Pumice",
+    "name": "Pumice",
+    "slug": "Pumice",
+    "folder": "Pumice",
+    "aliases": [],
+    "count": 50,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Igneous (extrusive, felsic)",
+    "topClass": "Igneous",
+    "texture": "Vesicular, frothy",
+    "grainSize": "",
+    "sorting": "",
+    "rounding": "",
+    "composition": "Volcanic glass",
+    "protolith": "",
+    "environment": "Explosive eruptions",
+    "keyCues": [
+      "Very light",
+      "Frothy vesicles",
+      "Light color"
+    ],
+    "diagnosticTests": [
+      "May float",
+      "No acid fizz"
+    ],
+    "notes": "Very light; may float.",
+    "typoSafeForms": [
+      "pumice"
+    ]
+  },
+  {
+    "id": "QuartzSandstone",
+    "name": "Quartz Sandstone",
+    "slug": "QuartzSandstone",
+    "folder": "QuartzSandstone",
+    "aliases": [
+      "Quartz Arenite"
+    ],
+    "count": 20,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Sedimentary (clastic sandstone)",
+    "topClass": "Sedimentary",
+    "texture": "Well-sorted",
+    "grainSize": "Sand",
+    "sorting": "Well sorted",
+    "rounding": "",
+    "composition": "Mostly quartz",
+    "protolith": "",
+    "environment": "Beaches, deserts",
+    "keyCues": [
+      "Well sorted sand",
+      "Quartz rich",
+      "Light color"
+    ],
+    "diagnosticTests": [
+      "Grains feel sandy",
+      "No acid fizz"
+    ],
+    "notes": "Hard, light-colored sandstone.",
+    "typoSafeForms": [
+      "quartzarenite",
+      "quartzsandstone"
+    ]
+  },
+  {
+    "id": "Quartzite",
+    "name": "Quartzite",
+    "slug": "Quartzite",
+    "folder": "Quartzite",
+    "aliases": [],
+    "count": 60,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Metamorphic (non-foliated)",
+    "topClass": "Metamorphic",
+    "texture": "Granular, interlocking",
+    "grainSize": "",
+    "sorting": "",
+    "rounding": "",
+    "composition": "Recrystallized quartz",
+    "protolith": "Quartz sandstone",
+    "environment": "",
+    "keyCues": [
+      "Very hard",
+      "Interlocking quartz",
+      "Sugary texture"
+    ],
+    "diagnosticTests": [
+      "Scratches glass",
+      "Breaks across grains"
+    ],
+    "notes": "Very hard; breaks through grains.",
+    "typoSafeForms": [
+      "quartzite"
+    ]
+  },
+  {
+    "id": "Rhyolite",
+    "name": "Rhyolite",
+    "slug": "Rhyolite",
+    "folder": "Rhyolite",
+    "aliases": [],
+    "count": 50,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Igneous (extrusive, felsic)",
+    "topClass": "Igneous",
+    "texture": "Aphanitic to porphyritic",
+    "grainSize": "",
+    "sorting": "",
+    "rounding": "",
+    "composition": "Quartz + feldspar",
+    "protolith": "",
+    "environment": "Continental volcanism",
+    "keyCues": [
+      "Light, fine grained",
+      "Felsic",
+      "May be porphyritic"
+    ],
+    "diagnosticTests": [
+      "No acid fizz",
+      "Fine grained"
+    ],
+    "notes": "Felsic equivalent of granite.",
+    "typoSafeForms": []
+  },
+  {
+    "id": "Scoria",
+    "name": "Scoria",
+    "slug": "Scoria",
+    "folder": "Scoria",
+    "aliases": [],
+    "count": 50,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Igneous (extrusive, mafic)",
+    "topClass": "Igneous",
+    "texture": "Vesicular",
+    "grainSize": "",
+    "sorting": "",
+    "rounding": "",
+    "composition": "Basaltic glass and minerals",
+    "protolith": "",
+    "environment": "Cinder cones",
+    "keyCues": [
+      "Dark vesicular",
+      "Heavier than pumice",
+      "Mafic"
+    ],
+    "diagnosticTests": [
+      "Does not float",
+      "No acid fizz"
+    ],
+    "notes": "Dark vesicular; heavier than pumice.",
+    "typoSafeForms": [
+      "scoria"
+    ]
+  },
+  {
+    "id": "Serpentinite",
+    "name": "Serpentinite",
+    "slug": "Serpentinite",
+    "folder": "Serpentinite",
+    "aliases": [],
+    "count": 80,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Metamorphic (non-foliated)",
+    "topClass": "Metamorphic",
+    "texture": "Massive, waxy",
+    "grainSize": "",
+    "sorting": "",
+    "rounding": "",
+    "composition": "Serpentine minerals",
+    "protolith": "Ultramafic rocks",
+    "environment": "",
+    "keyCues": [
+      "Green, waxy",
+      "Slick feel",
+      "Massive"
+    ],
+    "diagnosticTests": [
+      "Waxy/greasy feel",
+      "No acid fizz"
+    ],
+    "notes": "Green, slick; may show veining.",
+    "typoSafeForms": [
+      "serpentinite"
+    ]
+  },
+  {
+    "id": "Shale",
+    "name": "Shale",
+    "slug": "Shale",
+    "folder": "Shale",
+    "aliases": [],
+    "count": 60,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Sedimentary (clastic)",
+    "topClass": "Sedimentary",
+    "texture": "Fissile",
+    "grainSize": "Clay to silt",
+    "sorting": "",
+    "rounding": "",
+    "composition": "Clay minerals + silt",
+    "protolith": "",
+    "environment": "Low-energy water",
+    "keyCues": [
+      "Fissile layers",
+      "Very fine grained",
+      "Dull"
+    ],
+    "diagnosticTests": [
+      "Breaks into thin sheets",
+      "No acid fizz"
+    ],
+    "notes": "Splits into thin sheets.",
+    "typoSafeForms": []
+  },
+  {
+    "id": "Siltstone",
+    "name": "Siltstone",
+    "slug": "Siltstone",
+    "folder": "Siltstone",
+    "aliases": [],
+    "count": 65,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Sedimentary (clastic)",
+    "topClass": "Sedimentary",
+    "texture": "Fine, gritty",
+    "grainSize": "Silt",
+    "sorting": "",
+    "rounding": "",
+    "composition": "Silt-sized quartz/feldspar",
+    "protolith": "",
+    "environment": "Low-energy water",
+    "keyCues": [
+      "Fine gritty feel",
+      "Thin bedding",
+      "Not fissile"
+    ],
+    "diagnosticTests": [
+      "Feels gritty",
+      "No acid fizz"
+    ],
+    "notes": "Feels gritty; not fissile.",
+    "typoSafeForms": [
+      "siltstone"
+    ]
+  },
+  {
+    "id": "Slate",
+    "name": "Slate",
+    "slug": "Slate",
+    "folder": "Slate",
+    "aliases": [],
+    "count": 75,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Metamorphic (foliated)",
+    "topClass": "Metamorphic",
+    "texture": "Slaty cleavage",
+    "grainSize": "",
+    "sorting": "",
+    "rounding": "",
+    "composition": "Fine micas + quartz",
+    "protolith": "Shale",
+    "environment": "",
+    "keyCues": [
+      "Slaty cleavage",
+      "Very fine grained",
+      "Dull luster"
+    ],
+    "diagnosticTests": [
+      "Splits into flat plates",
+      "No acid fizz"
+    ],
+    "notes": "Splits into thin plates; dull.",
+    "typoSafeForms": []
+  },
+  {
+    "id": "Syenite",
+    "name": "Syenite",
+    "slug": "Syenite",
+    "folder": "Syenite",
+    "aliases": [],
+    "count": 50,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Igneous (intrusive, intermediate-felsic)",
+    "topClass": "Igneous",
+    "texture": "Phaneritic",
+    "grainSize": "",
+    "sorting": "",
+    "rounding": "",
+    "composition": "Alkali feldspar + hornblende",
+    "protolith": "",
+    "environment": "Plutonic",
+    "keyCues": [
+      "Coarse grained",
+      "Alkali feldspar rich",
+      "Little quartz"
+    ],
+    "diagnosticTests": [
+      "No acid fizz",
+      "Visible feldspar"
+    ],
+    "notes": "Similar to granite but little quartz.",
+    "typoSafeForms": []
+  },
+  {
+    "id": "TalcSchistSoapstone",
+    "name": "Talc Schist (Soapstone)",
+    "slug": "TalcSchistSoapstone",
+    "folder": "TalcSchistSoapstone",
+    "aliases": [
+      "Soapstone",
+      "Talc Schist"
+    ],
+    "count": 30,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Metamorphic (non-foliated to schistose)",
+    "topClass": "Metamorphic",
+    "texture": "Soapy, talc-rich",
+    "grainSize": "",
+    "sorting": "",
+    "rounding": "",
+    "composition": "Talc with or without chlorite",
+    "protolith": "Ultramafic rocks",
+    "environment": "",
+    "keyCues": [
+      "Very soft",
+      "Soapy feel",
+      "Green to gray"
+    ],
+    "diagnosticTests": [
+      "Scratches with fingernail",
+      "No acid fizz"
+    ],
+    "notes": "Very soft; scratches with fingernail.",
+    "typoSafeForms": [
+      "soapstone",
+      "talcschist",
+      "talcschistsoapstone"
+    ]
+  },
+  {
+    "id": "Travertine",
+    "name": "Travertine",
+    "slug": "Travertine",
+    "folder": "Travertine",
+    "aliases": [],
+    "count": 50,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Sedimentary (chemical limestone)",
+    "topClass": "Sedimentary",
+    "texture": "Banded, porous",
+    "grainSize": "",
+    "sorting": "",
+    "rounding": "",
+    "composition": "Calcite",
+    "protolith": "",
+    "environment": "Hot springs, caves",
+    "keyCues": [
+      "Banded, porous carbonate",
+      "Tan to white",
+      "Fizzes in acid"
+    ],
+    "diagnosticTests": [
+      "Strong acid fizz",
+      "Porous banding"
+    ],
+    "notes": "Layered, often tan.",
+    "typoSafeForms": [
+      "travertine"
+    ]
+  },
+  {
+    "id": "Tuff",
+    "name": "Tuff",
+    "slug": "Tuff",
+    "folder": "Tuff",
+    "aliases": [],
+    "count": 50,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Igneous (pyroclastic)",
+    "topClass": "Igneous",
+    "texture": "Ash-sized fragments",
+    "grainSize": "",
+    "sorting": "",
+    "rounding": "",
+    "composition": "Volcanic ash and glass",
+    "protolith": "",
+    "environment": "Explosive eruptions",
+    "keyCues": [
+      "Ash-sized fragments",
+      "Lightweight",
+      "Layered"
+    ],
+    "diagnosticTests": [
+      "Volcanic ash fragments",
+      "No acid fizz"
+    ],
+    "notes": "Consolidated ash.",
+    "typoSafeForms": []
+  },
+  {
+    "id": "TuffBreccia",
+    "name": "Tuff Breccia",
+    "slug": "TuffBreccia",
+    "folder": "TuffBreccia",
+    "aliases": [],
+    "count": 7,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "type": "Igneous (pyroclastic)",
+    "topClass": "Igneous",
+    "texture": "Ash with large angular clasts",
+    "grainSize": "",
+    "sorting": "",
+    "rounding": "",
+    "composition": "Volcanic fragments",
+    "protolith": "",
+    "environment": "Explosive eruptions",
+    "keyCues": [
+      "Angular volcanic clasts",
+      "Ash matrix",
+      "Poorly sorted"
+    ],
+    "diagnosticTests": [
+      "Angular volcanic fragments",
+      "No acid fizz"
+    ],
+    "notes": "Breccia with volcanic ash matrix.",
+    "typoSafeForms": [
+      "tuffbreccia"
+    ]
+  }
+]

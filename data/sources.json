@@ -1,0 +1,20 @@
+{
+  "seedSource": "rocks_and_minerals_traits.xlsx",
+  "seedExtractedDate": "2026-12-08",
+  "seedWorkbookSha256": "200ae3e1031c2b93536dabffce06a4b9507e76a83a24c37fc235391303e15d05",
+  "liveJsImportStatus": "IMPORTED",
+  "liveFiles": {
+    "mineralData.js": {
+      "url": "https://www.scioly.rocks/mineralData.js",
+      "fetchedAt": "2026-12-12T15:35:19.402Z",
+      "sha256": "6983a21d7db741e0d1511bc08dada6e11ab811a02e3a3a76226ba2def05e8d86"
+    },
+    "rocksData.js": {
+      "url": "https://www.scioly.rocks/rocksData.js",
+      "fetchedAt": "2026-12-12T15:35:19.402Z",
+      "sha256": "9b7bef512bdb1ae69f0c52b28726812d9263ebe8311a1b043249e399ffb3536d"
+    }
+  },
+  "datasetBundleSha256": "b6c7b5b0a7b99e67ff3bd74bbe966773794be1bd71bf05eecdb1f851c2942015",
+  "generatedAt": "2026-12-12T15:35:19.402Z"
+}

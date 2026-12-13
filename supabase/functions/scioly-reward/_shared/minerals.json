@@ -1,0 +1,2870 @@
+[
+  {
+    "id": "Actinolite",
+    "name": "Actinolite",
+    "folder": "Actinolite",
+    "aliases": [
+      "Nephrite"
+    ],
+    "count": 209,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "Ca₂(Mg,Fe)₅Si₈O₂₂(OH)₂",
+    "hardness": "5-6",
+    "hardnessParsed": {
+      "min": 5,
+      "max": 6,
+      "mid": 5.5
+    },
+    "streak": "White to colorless",
+    "cleavage": "Two directions at 56° & 124°",
+    "specificGravity": "3.0-3.2",
+    "specificGravityParsed": {
+      "min": 3,
+      "max": 3.2,
+      "mid": 3.1
+    },
+    "crystalSystem": "Monoclinic",
+    "family": "Silicate • Amphibole",
+    "silicateType": "Inosilicate (double-chain silicate)",
+    "polymorphs": "",
+    "uses": "Metamorphic indicator",
+    "notes": "Green amphibole typical of greenschist-facies rocks; fibrous forms are asbestos.",
+    "typoSafeForms": [
+      "actinolite",
+      "nephrite"
+    ]
+  },
+  {
+    "id": "Agate",
+    "name": "Agate",
+    "folder": "Agate",
+    "aliases": [],
+    "count": 148,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "SiO₂",
+    "hardness": "7",
+    "hardnessParsed": {
+      "min": 7,
+      "max": 7,
+      "mid": 7
+    },
+    "streak": "White",
+    "cleavage": "None; conchoidal fracture",
+    "specificGravity": "2.65",
+    "specificGravityParsed": {
+      "min": 2.65,
+      "max": 2.65,
+      "mid": 2.65
+    },
+    "crystalSystem": "Hexagonal (trigonal)",
+    "family": "Silicate • Quartz",
+    "silicateType": "Tectosilicate (framework silicate)",
+    "polymorphs": "Cristobalite, tridymite, coesite, stishovite",
+    "uses": "Gem & lapidary, common rock-forming mineral",
+    "notes": "Banded chalcedony filling cavities with concentric layers. Defines Mohs hardness 7.",
+    "typoSafeForms": []
+  },
+  {
+    "id": "Alabaster",
+    "name": "Alabaster",
+    "folder": "Alabaster",
+    "aliases": [],
+    "count": 24,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "CaSO₄·2H₂O",
+    "hardness": "2",
+    "hardnessParsed": {
+      "min": 2,
+      "max": 2,
+      "mid": 2
+    },
+    "streak": "White",
+    "cleavage": "Perfect {010}; distinct {100}/{011} (66°/114°)",
+    "specificGravity": "2.30",
+    "specificGravityParsed": {
+      "min": 2.3,
+      "max": 2.3,
+      "mid": 2.3
+    },
+    "crystalSystem": "Monoclinic",
+    "family": "Sulfate • Gypsum group",
+    "silicateType": "",
+    "polymorphs": "Anhydrite (CaSO₄), bassanite (CaSO₄·0.5H₂O)",
+    "uses": "Plaster, drywall, carvings",
+    "notes": "Fine-grained massive gypsum used for carving. Defines Mohs hardness 2.",
+    "typoSafeForms": [
+      "alabaster"
+    ]
+  },
+  {
+    "id": "Albite",
+    "name": "Albite",
+    "folder": "Albite",
+    "aliases": [],
+    "count": 150,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "NaAlSi₃O₈",
+    "hardness": "6-6.5",
+    "hardnessParsed": {
+      "min": 6,
+      "max": 6.5,
+      "mid": 6.25
+    },
+    "streak": "White",
+    "cleavage": "Two directions at ~90° (prismatic)",
+    "specificGravity": "2.62",
+    "specificGravityParsed": {
+      "min": 2.62,
+      "max": 2.62,
+      "mid": 2.62
+    },
+    "crystalSystem": "Triclinic",
+    "family": "Silicate • Feldspar",
+    "silicateType": "Tectosilicate (framework silicate)",
+    "polymorphs": "",
+    "uses": "Ceramics, glass manufacturing",
+    "notes": "Sodium-rich plagioclase feldspar common in granites.",
+    "typoSafeForms": []
+  },
+  {
+    "id": "Almandine",
+    "name": "Almandine",
+    "folder": "Almandine",
+    "aliases": [],
+    "count": 150,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "Fe₃Al₂(SiO₄)₃",
+    "hardness": "7-7.5",
+    "hardnessParsed": {
+      "min": 7,
+      "max": 7.5,
+      "mid": 7.25
+    },
+    "streak": "White",
+    "cleavage": "None; conchoidal to uneven fracture",
+    "specificGravity": "4.10-4.30",
+    "specificGravityParsed": {
+      "min": 4.1,
+      "max": 4.3,
+      "mid": 4.2
+    },
+    "crystalSystem": "Isometric",
+    "family": "Silicate • Garnet group",
+    "silicateType": "Nesosilicate (isolated tetrahedra)",
+    "polymorphs": "",
+    "uses": "Abrasive garnet sand, gemstone",
+    "notes": "Deep red garnet common in mica schists.",
+    "typoSafeForms": [
+      "almandine"
+    ]
+  },
+  {
+    "id": "Amazonite",
+    "name": "Amazonite",
+    "folder": "Amazonite",
+    "aliases": [],
+    "count": 149,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "KAlSi₃O₈",
+    "hardness": "6-6.5",
+    "hardnessParsed": {
+      "min": 6,
+      "max": 6.5,
+      "mid": 6.25
+    },
+    "streak": "White",
+    "cleavage": "Two directions at ~90° (prismatic)",
+    "specificGravity": "2.56",
+    "specificGravityParsed": {
+      "min": 2.56,
+      "max": 2.56,
+      "mid": 2.56
+    },
+    "crystalSystem": "Triclinic",
+    "family": "Silicate • Feldspar",
+    "silicateType": "Tectosilicate (framework silicate)",
+    "polymorphs": "",
+    "uses": "Ceramics, glass manufacturing",
+    "notes": "Green variety of microcline feldspar colored by trace lead.",
+    "typoSafeForms": []
+  },
+  {
+    "id": "Amethyst",
+    "name": "Amethyst",
+    "folder": "Amethyst",
+    "aliases": [],
+    "count": 148,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "SiO₂",
+    "hardness": "7",
+    "hardnessParsed": {
+      "min": 7,
+      "max": 7,
+      "mid": 7
+    },
+    "streak": "White",
+    "cleavage": "None; conchoidal fracture",
+    "specificGravity": "2.65",
+    "specificGravityParsed": {
+      "min": 2.65,
+      "max": 2.65,
+      "mid": 2.65
+    },
+    "crystalSystem": "Hexagonal (trigonal)",
+    "family": "Silicate • Quartz",
+    "silicateType": "Tectosilicate (framework silicate)",
+    "polymorphs": "Cristobalite, tridymite, coesite, stishovite",
+    "uses": "Gemstone",
+    "notes": "Purple quartz colored by trace iron and natural irradiation. Defines Mohs hardness 7.",
+    "typoSafeForms": [
+      "amethyst"
+    ]
+  },
+  {
+    "id": "Apophyllite",
+    "name": "Apophyllite",
+    "folder": "Apophyllite",
+    "aliases": [],
+    "count": 583,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "KCa₄Si₈O₂₀(F,OH)·8H₂O",
+    "hardness": "4.5-5",
+    "hardnessParsed": {
+      "min": 4.5,
+      "max": 5,
+      "mid": 4.75
+    },
+    "streak": "White",
+    "cleavage": "Perfect basal {001}; poor prismatic",
+    "specificGravity": "2.3",
+    "specificGravityParsed": {
+      "min": 2.3,
+      "max": 2.3,
+      "mid": 2.3
+    },
+    "crystalSystem": "Tetragonal",
+    "family": "Silicate • Phyllosilicate",
+    "silicateType": "Phyllosilicate (sheet silicate)",
+    "polymorphs": "",
+    "uses": "Collector mineral",
+    "notes": "Pyramidal tabular crystals with pearly cleavage; common in basalt geodes.",
+    "typoSafeForms": [
+      "apophyllite"
+    ]
+  },
+  {
+    "id": "Aragonite",
+    "name": "Aragonite",
+    "folder": "Aragonite",
+    "aliases": [],
+    "count": 424,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "CaCO₃",
+    "hardness": "3.5-4",
+    "hardnessParsed": {
+      "min": 3.5,
+      "max": 4,
+      "mid": 3.75
+    },
+    "streak": "White",
+    "cleavage": "Distinct {010}; poor {110/{021}}",
+    "specificGravity": "2.94",
+    "specificGravityParsed": {
+      "min": 2.94,
+      "max": 2.94,
+      "mid": 2.94
+    },
+    "crystalSystem": "Orthorhombic",
+    "family": "Carbonate mineral",
+    "silicateType": "",
+    "polymorphs": "Calcite, vaterite",
+    "uses": "Aquarium supplements, biomineral component",
+    "notes": "Orthorhombic polymorph of calcite; forms acicular or twinned crystals. Effervesces readily with dilute HCl.",
+    "typoSafeForms": []
+  },
+  {
+    "id": "Augite",
+    "name": "Augite",
+    "folder": "Augite",
+    "aliases": [],
+    "count": 192,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "(Ca,Na)(Mg,Fe,Al)(Si,Al)₂O₆",
+    "hardness": "5-6",
+    "hardnessParsed": {
+      "min": 5,
+      "max": 6,
+      "mid": 5.5
+    },
+    "streak": "Pale gray",
+    "cleavage": "Two directions at ~87° & 93°",
+    "specificGravity": "3.3-3.5",
+    "specificGravityParsed": {
+      "min": 3.3,
+      "max": 3.5,
+      "mid": 3.4
+    },
+    "crystalSystem": "Monoclinic",
+    "family": "Silicate • Pyroxene",
+    "silicateType": "Inosilicate (single-chain silicate)",
+    "polymorphs": "",
+    "uses": "Major ferromagnesian mineral in mafic rocks",
+    "notes": "Dark pyroxene in basalts and gabbros; crystals show 87°/93° cleavages.",
+    "typoSafeForms": []
+  },
+  {
+    "id": "Aventurine",
+    "name": "Aventurine",
+    "folder": "Aventurine",
+    "aliases": [],
+    "count": 40,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "SiO₂",
+    "hardness": "7",
+    "hardnessParsed": {
+      "min": 7,
+      "max": 7,
+      "mid": 7
+    },
+    "streak": "White",
+    "cleavage": "None; conchoidal fracture",
+    "specificGravity": "2.65",
+    "specificGravityParsed": {
+      "min": 2.65,
+      "max": 2.65,
+      "mid": 2.65
+    },
+    "crystalSystem": "Hexagonal (trigonal)",
+    "family": "Silicate • Quartz",
+    "silicateType": "Tectosilicate (framework silicate)",
+    "polymorphs": "Cristobalite, tridymite, coesite, stishovite",
+    "uses": "Gem & lapidary, common rock-forming mineral",
+    "notes": "Quartz containing reflective inclusions (commonly fuchsite) giving aventurescence. Defines Mohs hardness 7.",
+    "typoSafeForms": [
+      "aventurine"
+    ]
+  },
+  {
+    "id": "Azurite",
+    "name": "Azurite",
+    "folder": "Azurite",
+    "aliases": [],
+    "count": 585,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "Cu₃(CO₃)₂(OH)₂",
+    "hardness": "3.5-4",
+    "hardnessParsed": {
+      "min": 3.5,
+      "max": 4,
+      "mid": 3.75
+    },
+    "streak": "Light blue",
+    "cleavage": "Perfect {011}; fair {100}",
+    "specificGravity": "3.77-3.89",
+    "specificGravityParsed": {
+      "min": 3.77,
+      "max": 3.89,
+      "mid": 3.83
+    },
+    "crystalSystem": "Monoclinic",
+    "family": "Carbonate mineral",
+    "silicateType": "",
+    "polymorphs": "",
+    "uses": "Copper ore, blue pigment",
+    "notes": "Deep azure crystals often altering to malachite; effervesces readily with warm dilute HCl.",
+    "typoSafeForms": []
+  },
+  {
+    "id": "Barite",
+    "name": "Barite",
+    "folder": "Barite",
+    "aliases": [],
+    "count": 586,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "BaSO₄",
+    "hardness": "3-3.5",
+    "hardnessParsed": {
+      "min": 3,
+      "max": 3.5,
+      "mid": 3.25
+    },
+    "streak": "White",
+    "cleavage": "Perfect {010}; good {001} and {210}",
+    "specificGravity": "4.3-4.6",
+    "specificGravityParsed": {
+      "min": 4.3,
+      "max": 4.6,
+      "mid": 4.45
+    },
+    "crystalSystem": "Orthorhombic",
+    "family": "Sulfate mineral",
+    "silicateType": "",
+    "polymorphs": "",
+    "uses": "Drilling mud weighting agent",
+    "notes": "High specific gravity; tabular crystals form 'desert roses'.",
+    "typoSafeForms": []
+  },
+  {
+    "id": "Beryl",
+    "name": "Beryl",
+    "folder": "Beryl",
+    "aliases": [],
+    "count": 590,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "Be₃Al₂Si₆O₁₈",
+    "hardness": "7.5-8",
+    "hardnessParsed": {
+      "min": 7.5,
+      "max": 8,
+      "mid": 7.75
+    },
+    "streak": "White",
+    "cleavage": "Poor basal {0001}; indistinct {1010}",
+    "specificGravity": "2.70-2.80",
+    "specificGravityParsed": {
+      "min": 2.7,
+      "max": 2.8,
+      "mid": 2.75
+    },
+    "crystalSystem": "Hexagonal",
+    "family": "Silicate • Beryl group",
+    "silicateType": "Cyclosilicate (ring silicate)",
+    "polymorphs": "",
+    "uses": "Gem varieties (emerald, aquamarine) and beryllium ore",
+    "notes": "Hexagonal prisms with channel inclusions hosting water or alkalis.",
+    "typoSafeForms": []
+  },
+  {
+    "id": "Biotite",
+    "name": "Biotite",
+    "folder": "Biotite",
+    "aliases": [],
+    "count": 173,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "K(Mg,Fe)₃AlSi₃O₁₀(F,OH)₂",
+    "hardness": "2-3",
+    "hardnessParsed": {
+      "min": 2,
+      "max": 3,
+      "mid": 2.5
+    },
+    "streak": "White",
+    "cleavage": "Perfect basal {001}",
+    "specificGravity": "3.0-3.3",
+    "specificGravityParsed": {
+      "min": 3,
+      "max": 3.3,
+      "mid": 3.15
+    },
+    "crystalSystem": "Monoclinic",
+    "family": "Silicate • Mica",
+    "silicateType": "Phyllosilicate (sheet silicate)",
+    "polymorphs": "Polymorphic 2M/1M stacking variants",
+    "uses": "Electrical insulators, fillers",
+    "notes": "Dark mica rich in Fe and Mg; common in granitic & metamorphic rocks.",
+    "typoSafeForms": []
+  },
+  {
+    "id": "Bornite",
+    "name": "Bornite",
+    "folder": "Bornite",
+    "aliases": [],
+    "count": 176,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "Cu₅FeS₄",
+    "hardness": "3",
+    "hardnessParsed": {
+      "min": 3,
+      "max": 3,
+      "mid": 3
+    },
+    "streak": "Gray-black",
+    "cleavage": "Poor; conchoidal fracture",
+    "specificGravity": "4.9-5.1",
+    "specificGravityParsed": {
+      "min": 4.9,
+      "max": 5.1,
+      "mid": 5
+    },
+    "crystalSystem": "Orthorhombic (pseudo-isometric)",
+    "family": "Sulfide mineral",
+    "silicateType": "",
+    "polymorphs": "",
+    "uses": "Copper ore",
+    "notes": "Known as 'peacock ore' for vivid iridescent tarnish colors.",
+    "typoSafeForms": []
+  },
+  {
+    "id": "Calcite",
+    "name": "Calcite",
+    "folder": "Calcite",
+    "aliases": [],
+    "count": 148,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "CaCO₃",
+    "hardness": "3",
+    "hardnessParsed": {
+      "min": 3,
+      "max": 3,
+      "mid": 3
+    },
+    "streak": "White",
+    "cleavage": "Perfect rhombohedral (3 directions at 75°)",
+    "specificGravity": "2.71",
+    "specificGravityParsed": {
+      "min": 2.71,
+      "max": 2.71,
+      "mid": 2.71
+    },
+    "crystalSystem": "Trigonal",
+    "family": "Carbonate mineral",
+    "silicateType": "",
+    "polymorphs": "Aragonite, vaterite",
+    "uses": "Cement, lime, optics",
+    "notes": "Displays rhombohedral cleavage and strong double refraction. Effervesces vigorously with cold dilute HCl. Defines Mohs hardness 3.",
+    "typoSafeForms": []
+  },
+  {
+    "id": "Celestite",
+    "name": "Celestite",
+    "folder": "Celestite",
+    "aliases": [],
+    "count": 150,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "SrSO₄",
+    "hardness": "3-3.5",
+    "hardnessParsed": {
+      "min": 3,
+      "max": 3.5,
+      "mid": 3.25
+    },
+    "streak": "White",
+    "cleavage": "Perfect {110}; good {211}",
+    "specificGravity": "3.9",
+    "specificGravityParsed": {
+      "min": 3.9,
+      "max": 3.9,
+      "mid": 3.9
+    },
+    "crystalSystem": "Orthorhombic",
+    "family": "Sulfate mineral",
+    "silicateType": "",
+    "polymorphs": "",
+    "uses": "Strontium source (fireworks)",
+    "notes": "Sky-blue tabular crystals in sedimentary cavities.",
+    "typoSafeForms": [
+      "celestite"
+    ]
+  },
+  {
+    "id": "Chalcedony",
+    "name": "Chalcedony",
+    "folder": "Chalcedony",
+    "aliases": [],
+    "count": 147,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "SiO₂",
+    "hardness": "7",
+    "hardnessParsed": {
+      "min": 7,
+      "max": 7,
+      "mid": 7
+    },
+    "streak": "White",
+    "cleavage": "None; conchoidal fracture",
+    "specificGravity": "2.65",
+    "specificGravityParsed": {
+      "min": 2.65,
+      "max": 2.65,
+      "mid": 2.65
+    },
+    "crystalSystem": "Hexagonal (trigonal)",
+    "family": "Silicate • Quartz",
+    "silicateType": "Tectosilicate (framework silicate)",
+    "polymorphs": "Cristobalite, tridymite, coesite, stishovite",
+    "uses": "Gem & lapidary, common rock-forming mineral",
+    "notes": "Cryptocrystalline quartz with fibrous microstructure. Defines Mohs hardness 7.",
+    "typoSafeForms": [
+      "chalcedony"
+    ]
+  },
+  {
+    "id": "Chalcopyrite",
+    "name": "Chalcopyrite",
+    "folder": "Chalcopyrite",
+    "aliases": [],
+    "count": 391,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "CuFeS₂",
+    "hardness": "3.5-4",
+    "hardnessParsed": {
+      "min": 3.5,
+      "max": 4,
+      "mid": 3.75
+    },
+    "streak": "Dark greenish black",
+    "cleavage": "Poor {112}; uneven fracture",
+    "specificGravity": "4.1-4.3",
+    "specificGravityParsed": {
+      "min": 4.1,
+      "max": 4.3,
+      "mid": 4.2
+    },
+    "crystalSystem": "Tetragonal",
+    "family": "Sulfide mineral",
+    "silicateType": "",
+    "polymorphs": "",
+    "uses": "Primary copper ore",
+    "notes": "Brassy tetragonal crystals with striated faces; iridescent tarnish common.",
+    "typoSafeForms": [
+      "chalcopyrite"
+    ]
+  },
+  {
+    "id": "Chrysocolla",
+    "name": "Chrysocolla",
+    "folder": "Chrysocolla",
+    "aliases": [],
+    "count": 150,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "(Cu,Al)₂H₂Si₂O₅(OH)₄·nH₂O",
+    "hardness": "2-4",
+    "hardnessParsed": {
+      "min": 2,
+      "max": 4,
+      "mid": 3
+    },
+    "streak": "Light blue-green",
+    "cleavage": "None; conchoidal fracture",
+    "specificGravity": "2.0-2.4",
+    "specificGravityParsed": {
+      "min": 2,
+      "max": 2.4,
+      "mid": 2.2
+    },
+    "crystalSystem": "Amorphous",
+    "family": "Silicate • Hydrated copper phyllosilicate",
+    "silicateType": "Phyllosilicate (sheet silicate)",
+    "polymorphs": "",
+    "uses": "Minor copper ore, decorative stone",
+    "notes": "Botryoidal blue-green masses lining oxidation zones of copper deposits.",
+    "typoSafeForms": [
+      "chrysocolla"
+    ]
+  },
+  {
+    "id": "Citrine",
+    "name": "Citrine",
+    "folder": "Citrine",
+    "aliases": [],
+    "count": 148,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "SiO₂",
+    "hardness": "7",
+    "hardnessParsed": {
+      "min": 7,
+      "max": 7,
+      "mid": 7
+    },
+    "streak": "White",
+    "cleavage": "None; conchoidal fracture",
+    "specificGravity": "2.65",
+    "specificGravityParsed": {
+      "min": 2.65,
+      "max": 2.65,
+      "mid": 2.65
+    },
+    "crystalSystem": "Hexagonal (trigonal)",
+    "family": "Silicate • Quartz",
+    "silicateType": "Tectosilicate (framework silicate)",
+    "polymorphs": "Cristobalite, tridymite, coesite, stishovite",
+    "uses": "Gemstone",
+    "notes": "Golden to orange quartz, frequently heat-treated amethyst. Defines Mohs hardness 7.",
+    "typoSafeForms": [
+      "citrine"
+    ]
+  },
+  {
+    "id": "Copper",
+    "name": "Copper",
+    "folder": "Copper",
+    "aliases": [],
+    "count": 556,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "Cu",
+    "hardness": "2.5-3",
+    "hardnessParsed": {
+      "min": 2.5,
+      "max": 3,
+      "mid": 2.75
+    },
+    "streak": "Copper red",
+    "cleavage": "None; hackly fracture",
+    "specificGravity": "8.96",
+    "specificGravityParsed": {
+      "min": 8.96,
+      "max": 8.96,
+      "mid": 8.96
+    },
+    "crystalSystem": "Isometric",
+    "family": "Native element",
+    "silicateType": "",
+    "polymorphs": "",
+    "uses": "Electrical wiring, alloys",
+    "notes": "Forms branching masses and wires; oxidizes to green patina.",
+    "typoSafeForms": [
+      "copper"
+    ]
+  },
+  {
+    "id": "Corundum",
+    "name": "Corundum",
+    "folder": "Corundum",
+    "aliases": [],
+    "count": 595,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "Al₂O₃",
+    "hardness": "9",
+    "hardnessParsed": {
+      "min": 9,
+      "max": 9,
+      "mid": 9
+    },
+    "streak": "White",
+    "cleavage": "No true cleavage; basal parting on {0001} and {10-11}",
+    "specificGravity": "3.97-4.05",
+    "specificGravityParsed": {
+      "min": 3.97,
+      "max": 4.05,
+      "mid": 4.01
+    },
+    "crystalSystem": "Trigonal",
+    "family": "Oxide mineral",
+    "silicateType": "",
+    "polymorphs": "",
+    "uses": "Gem varieties (ruby, sapphire), abrasive",
+    "notes": "Second hardest natural mineral; hexagonal barrel-shaped crystals. Defines Mohs hardness 9.",
+    "typoSafeForms": [
+      "corundum"
+    ]
+  },
+  {
+    "id": "Diamond",
+    "name": "Diamond",
+    "folder": "Diamond",
+    "aliases": [],
+    "count": 594,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "C",
+    "hardness": "10",
+    "hardnessParsed": {
+      "min": 10,
+      "max": 10,
+      "mid": 10
+    },
+    "streak": "None",
+    "cleavage": "Perfect octahedral {111}",
+    "specificGravity": "3.52",
+    "specificGravityParsed": {
+      "min": 3.52,
+      "max": 3.52,
+      "mid": 3.52
+    },
+    "crystalSystem": "Isometric",
+    "family": "Native element",
+    "silicateType": "",
+    "polymorphs": "Graphite, lonsdaleite",
+    "uses": "Gemstone, cutting tools",
+    "notes": "Cubic carbon structure with highest natural hardness. Defines Mohs hardness 10.",
+    "typoSafeForms": [
+      "diamond"
+    ]
+  },
+  {
+    "id": "Dioptase",
+    "name": "Dioptase",
+    "folder": "Dioptase",
+    "aliases": [],
+    "count": 150,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "Cu₆Si₆O₁₈·6H₂O",
+    "hardness": "5",
+    "hardnessParsed": {
+      "min": 5,
+      "max": 5,
+      "mid": 5
+    },
+    "streak": "Green",
+    "cleavage": "Perfect {10-11}; brittle fracture",
+    "specificGravity": "3.28-3.35",
+    "specificGravityParsed": {
+      "min": 3.28,
+      "max": 3.35,
+      "mid": 3.315
+    },
+    "crystalSystem": "Trigonal",
+    "family": "Silicate • Cyclosilicate",
+    "silicateType": "Cyclosilicate (ring silicate)",
+    "polymorphs": "",
+    "uses": "Collector mineral",
+    "notes": "Emerald-green crystals from arid copper oxidation zones.",
+    "typoSafeForms": [
+      "dioptase"
+    ]
+  },
+  {
+    "id": "Dolomite",
+    "name": "Dolomite",
+    "folder": "Dolomite",
+    "aliases": [],
+    "count": 331,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "CaMg(CO₃)₂",
+    "hardness": "3.5-4",
+    "hardnessParsed": {
+      "min": 3.5,
+      "max": 4,
+      "mid": 3.75
+    },
+    "streak": "White",
+    "cleavage": "Perfect rhombohedral (3 directions)",
+    "specificGravity": "2.85-2.89",
+    "specificGravityParsed": {
+      "min": 2.85,
+      "max": 2.89,
+      "mid": 2.87
+    },
+    "crystalSystem": "Trigonal",
+    "family": "Carbonate mineral",
+    "silicateType": "",
+    "polymorphs": "",
+    "uses": "Aggregate, magnesium source",
+    "notes": "Rhombohedra often curved; reacts weakly with cold dilute HCl but briskly when powdered or warmed.",
+    "typoSafeForms": [
+      "dolomite"
+    ]
+  },
+  {
+    "id": "Epidote",
+    "name": "Epidote",
+    "folder": "Epidote",
+    "aliases": [],
+    "count": 525,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "Ca₂(Al,Fe)₃(SiO₄)₃(OH)",
+    "hardness": "6-7",
+    "hardnessParsed": {
+      "min": 6,
+      "max": 7,
+      "mid": 6.5
+    },
+    "streak": "Colorless",
+    "cleavage": "Perfect {001}; poor {100}",
+    "specificGravity": "3.3-3.5",
+    "specificGravityParsed": {
+      "min": 3.3,
+      "max": 3.5,
+      "mid": 3.4
+    },
+    "crystalSystem": "Monoclinic",
+    "family": "Silicate • Sorosilicate",
+    "silicateType": "Sorosilicate (paired tetrahedra)",
+    "polymorphs": "Clinozoisite, zoisite",
+    "uses": "Metamorphic indicator, collector mineral",
+    "notes": "Pistachio-green prismatic crystals in hydrothermal veins.",
+    "typoSafeForms": [
+      "epidote"
+    ]
+  },
+  {
+    "id": "Fluorapatite",
+    "name": "Fluorapatite",
+    "folder": "Fluorapatite",
+    "aliases": [],
+    "count": 150,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "Ca₅(PO₄)₃F",
+    "hardness": "5",
+    "hardnessParsed": {
+      "min": 5,
+      "max": 5,
+      "mid": 5
+    },
+    "streak": "White",
+    "cleavage": "Poor basal {0001}; indistinct {10-10}",
+    "specificGravity": "3.1-3.2",
+    "specificGravityParsed": {
+      "min": 3.1,
+      "max": 3.2,
+      "mid": 3.15
+    },
+    "crystalSystem": "Hexagonal",
+    "family": "Phosphate mineral",
+    "silicateType": "",
+    "polymorphs": "",
+    "uses": "Phosphate fertilizer feedstock",
+    "notes": "Fluorine-dominant apatite; principal natural source of fluorine.",
+    "typoSafeForms": [
+      "fluorapatite"
+    ]
+  },
+  {
+    "id": "Fluorite",
+    "name": "Fluorite",
+    "folder": "Fluorite",
+    "aliases": [],
+    "count": 322,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "CaF₂",
+    "hardness": "4",
+    "hardnessParsed": {
+      "min": 4,
+      "max": 4,
+      "mid": 4
+    },
+    "streak": "White",
+    "cleavage": "Perfect octahedral (4 directions)",
+    "specificGravity": "3.18",
+    "specificGravityParsed": {
+      "min": 3.18,
+      "max": 3.18,
+      "mid": 3.18
+    },
+    "crystalSystem": "Isometric",
+    "family": "Halide mineral",
+    "silicateType": "",
+    "polymorphs": "",
+    "uses": "Metallurgical flux, hydrofluoric acid source",
+    "notes": "Cubic crystals with four perfect cleavages; often fluorescent. Defines Mohs hardness 4.",
+    "typoSafeForms": [
+      "fluorite"
+    ]
+  },
+  {
+    "id": "Galena",
+    "name": "Galena",
+    "folder": "Galena",
+    "aliases": [],
+    "count": 255,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "PbS",
+    "hardness": "2.5",
+    "hardnessParsed": {
+      "min": 2.5,
+      "max": 2.5,
+      "mid": 2.5
+    },
+    "streak": "Lead gray",
+    "cleavage": "Perfect cubic (3 directions at 90°)",
+    "specificGravity": "7.4-7.6",
+    "specificGravityParsed": {
+      "min": 7.4,
+      "max": 7.6,
+      "mid": 7.5
+    },
+    "crystalSystem": "Isometric",
+    "family": "Sulfide mineral",
+    "silicateType": "",
+    "polymorphs": "",
+    "uses": "Primary lead ore (and silver byproduct)",
+    "notes": "Very dense cubes with perfect cleavage.",
+    "typoSafeForms": [
+      "galena"
+    ]
+  },
+  {
+    "id": "Goethite",
+    "name": "Goethite",
+    "folder": "Goethite",
+    "aliases": [],
+    "count": 334,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "FeO(OH)",
+    "hardness": "5-5.5",
+    "hardnessParsed": {
+      "min": 5,
+      "max": 5.5,
+      "mid": 5.25
+    },
+    "streak": "Brownish yellow",
+    "cleavage": "Perfect {010}; distinct {110}",
+    "specificGravity": "3.9-4.4",
+    "specificGravityParsed": {
+      "min": 3.9,
+      "max": 4.4,
+      "mid": 4.15
+    },
+    "crystalSystem": "Orthorhombic",
+    "family": "Oxide/hydroxide mineral",
+    "silicateType": "",
+    "polymorphs": "Lepidocrocite, akaganeite",
+    "uses": "Iron ore",
+    "notes": "Brown acicular crystals and massive forms; major weathering product of iron minerals.",
+    "typoSafeForms": [
+      "goethite"
+    ]
+  },
+  {
+    "id": "Gold",
+    "name": "Gold",
+    "folder": "Gold",
+    "aliases": [],
+    "count": 585,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "Au",
+    "hardness": "2.5-3",
+    "hardnessParsed": {
+      "min": 2.5,
+      "max": 3,
+      "mid": 2.75
+    },
+    "streak": "Golden yellow",
+    "cleavage": "None; hackly fracture",
+    "specificGravity": "19.3",
+    "specificGravityParsed": {
+      "min": 19.3,
+      "max": 19.3,
+      "mid": 19.3
+    },
+    "crystalSystem": "Isometric",
+    "family": "Native element",
+    "silicateType": "",
+    "polymorphs": "",
+    "uses": "Precious metal, investment",
+    "notes": "Dense, malleable metal found in placer deposits and quartz veins.",
+    "typoSafeForms": []
+  },
+  {
+    "id": "Graphite",
+    "name": "Graphite",
+    "folder": "Graphite",
+    "aliases": [],
+    "count": 172,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "C",
+    "hardness": "1-2",
+    "hardnessParsed": {
+      "min": 1,
+      "max": 2,
+      "mid": 1.5
+    },
+    "streak": "Gray",
+    "cleavage": "Perfect basal {0001}",
+    "specificGravity": "2.1-2.3",
+    "specificGravityParsed": {
+      "min": 2.1,
+      "max": 2.3,
+      "mid": 2.2
+    },
+    "crystalSystem": "Hexagonal",
+    "family": "Native element",
+    "silicateType": "",
+    "polymorphs": "Diamond (high-pressure polymorph)",
+    "uses": "Pencils, lubricants, electrodes",
+    "notes": "Greasy feel; excellent electrical conductor.",
+    "typoSafeForms": []
+  },
+  {
+    "id": "Grossular",
+    "name": "Grossular",
+    "folder": "Grossular",
+    "aliases": [],
+    "count": 150,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "Ca₃Al₂(SiO₄)₃",
+    "hardness": "6.5-7.5",
+    "hardnessParsed": {
+      "min": 6.5,
+      "max": 7.5,
+      "mid": 7
+    },
+    "streak": "White",
+    "cleavage": "None; conchoidal to uneven fracture",
+    "specificGravity": "3.57-3.70",
+    "specificGravityParsed": {
+      "min": 3.57,
+      "max": 3.7,
+      "mid": 3.635
+    },
+    "crystalSystem": "Isometric",
+    "family": "Silicate • Garnet group",
+    "silicateType": "Nesosilicate (isolated tetrahedra)",
+    "polymorphs": "",
+    "uses": "Gem varieties (tsavorite, hessonite)",
+    "notes": "Forms dodecahedra in skarns and metamorphosed limestones.",
+    "typoSafeForms": [
+      "grossular"
+    ]
+  },
+  {
+    "id": "Halite",
+    "name": "Halite",
+    "folder": "Halite",
+    "aliases": [],
+    "count": 223,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "NaCl",
+    "hardness": "2-2.5",
+    "hardnessParsed": {
+      "min": 2,
+      "max": 2.5,
+      "mid": 2.25
+    },
+    "streak": "White",
+    "cleavage": "Perfect cubic (3 directions at 90°)",
+    "specificGravity": "2.17",
+    "specificGravityParsed": {
+      "min": 2.17,
+      "max": 2.17,
+      "mid": 2.17
+    },
+    "crystalSystem": "Isometric (cubic)",
+    "family": "Halide mineral",
+    "silicateType": "",
+    "polymorphs": "",
+    "uses": "Table salt, de-icing",
+    "notes": "Cubic crystals with salty taste; evaporite mineral.",
+    "typoSafeForms": []
+  },
+  {
+    "id": "Hematite",
+    "name": "Hematite",
+    "folder": "Hematite",
+    "aliases": [],
+    "count": 415,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "Fe₂O₃",
+    "hardness": "5-6.5",
+    "hardnessParsed": {
+      "min": 5,
+      "max": 6.5,
+      "mid": 5.75
+    },
+    "streak": "Reddish brown",
+    "cleavage": "None; parting on {0001}",
+    "specificGravity": "5.2-5.3",
+    "specificGravityParsed": {
+      "min": 5.2,
+      "max": 5.3,
+      "mid": 5.25
+    },
+    "crystalSystem": "Trigonal",
+    "family": "Oxide mineral",
+    "silicateType": "",
+    "polymorphs": "",
+    "uses": "Major iron ore, pigment",
+    "notes": "Steel-gray metallic to earthy red forms.",
+    "typoSafeForms": []
+  },
+  {
+    "id": "Hornblende",
+    "name": "Hornblende",
+    "folder": "Hornblende",
+    "aliases": [],
+    "count": 180,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "Complex Ca₂(Mg,Fe,Al)₅(Al,Si)₈O₂₂(OH)₂",
+    "hardness": "5-6",
+    "hardnessParsed": {
+      "min": 5,
+      "max": 6,
+      "mid": 5.5
+    },
+    "streak": "White to colorless",
+    "cleavage": "Two directions at 56° & 124°",
+    "specificGravity": "3.2-3.4",
+    "specificGravityParsed": {
+      "min": 3.2,
+      "max": 3.4,
+      "mid": 3.3
+    },
+    "crystalSystem": "Monoclinic",
+    "family": "Silicate • Amphibole",
+    "silicateType": "Inosilicate (double-chain silicate)",
+    "polymorphs": "",
+    "uses": "Common metamorphic mineral",
+    "notes": "Dark amphibole with cleavages intersecting at 56° & 124°.",
+    "typoSafeForms": [
+      "hornblende"
+    ]
+  },
+  {
+    "id": "Jasper",
+    "name": "Jasper",
+    "folder": "Jasper",
+    "aliases": [],
+    "count": 150,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "SiO₂",
+    "hardness": "7",
+    "hardnessParsed": {
+      "min": 7,
+      "max": 7,
+      "mid": 7
+    },
+    "streak": "White",
+    "cleavage": "None; conchoidal fracture",
+    "specificGravity": "2.65",
+    "specificGravityParsed": {
+      "min": 2.65,
+      "max": 2.65,
+      "mid": 2.65
+    },
+    "crystalSystem": "Hexagonal (trigonal)",
+    "family": "Silicate • Quartz",
+    "silicateType": "Tectosilicate (framework silicate)",
+    "polymorphs": "Cristobalite, tridymite, coesite, stishovite",
+    "uses": "Gem & lapidary, common rock-forming mineral",
+    "notes": "Opaque, iron-rich chalcedony with red to brown patterns. Defines Mohs hardness 7.",
+    "typoSafeForms": [
+      "jasper"
+    ]
+  },
+  {
+    "id": "Kaolinite",
+    "name": "Kaolinite",
+    "folder": "Kaolinite",
+    "aliases": [],
+    "count": 160,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "Al₂Si₂O₅(OH)₄",
+    "hardness": "2-2.5",
+    "hardnessParsed": {
+      "min": 2,
+      "max": 2.5,
+      "mid": 2.25
+    },
+    "streak": "White",
+    "cleavage": "Perfect basal {001} (micaceous)",
+    "specificGravity": "2.60",
+    "specificGravityParsed": {
+      "min": 2.6,
+      "max": 2.6,
+      "mid": 2.6
+    },
+    "crystalSystem": "Triclinic",
+    "family": "Silicate • Clay mineral",
+    "silicateType": "Phyllosilicate (sheet silicate)",
+    "polymorphs": "Dickite, nacrite, halloysite",
+    "uses": "Ceramics, paper coating",
+    "notes": "Soft earthy clay produced by weathering of feldspars.",
+    "typoSafeForms": [
+      "kaolinite"
+    ]
+  },
+  {
+    "id": "Kyanite",
+    "name": "Kyanite",
+    "folder": "Kyanite",
+    "aliases": [],
+    "count": 273,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "Al₂SiO₅",
+    "hardness": "4.5 parallel / 6.5 perpendicular",
+    "hardnessParsed": null,
+    "streak": "White",
+    "cleavage": "Perfect {100}; good {010}; poor {001}",
+    "specificGravity": "3.53-3.67",
+    "specificGravityParsed": {
+      "min": 3.53,
+      "max": 3.67,
+      "mid": 3.6
+    },
+    "crystalSystem": "Triclinic",
+    "family": "Silicate • Nesosilicate",
+    "silicateType": "Nesosilicate (isolated tetrahedra)",
+    "polymorphs": "Andalusite, sillimanite",
+    "uses": "Refractory ceramics, metamorphic indicator",
+    "notes": "Blue bladed crystals with strongly anisotropic hardness.",
+    "typoSafeForms": []
+  },
+  {
+    "id": "Labradorite",
+    "name": "Labradorite",
+    "folder": "Labradorite",
+    "aliases": [],
+    "count": 151,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "(Ca,Na)(Al,Si)₄O₈",
+    "hardness": "6-6.5",
+    "hardnessParsed": {
+      "min": 6,
+      "max": 6.5,
+      "mid": 6.25
+    },
+    "streak": "White",
+    "cleavage": "Two directions at ~90° (prismatic)",
+    "specificGravity": "2.70",
+    "specificGravityParsed": {
+      "min": 2.7,
+      "max": 2.7,
+      "mid": 2.7
+    },
+    "crystalSystem": "Triclinic",
+    "family": "Silicate • Feldspar",
+    "silicateType": "Tectosilicate (framework silicate)",
+    "polymorphs": "",
+    "uses": "Ceramics, glass manufacturing",
+    "notes": "Intermediate plagioclase displaying labradorescence.",
+    "typoSafeForms": [
+      "labradorite"
+    ]
+  },
+  {
+    "id": "Lepidolite",
+    "name": "Lepidolite",
+    "folder": "Lepidolite",
+    "aliases": [],
+    "count": 238,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "K(Li,Al)₃(Si,Al)₄O₁₀(F,OH)₂",
+    "hardness": "2-3",
+    "hardnessParsed": {
+      "min": 2,
+      "max": 3,
+      "mid": 2.5
+    },
+    "streak": "White",
+    "cleavage": "Perfect basal {001}",
+    "specificGravity": "2.8-2.9",
+    "specificGravityParsed": {
+      "min": 2.8,
+      "max": 2.9,
+      "mid": 2.85
+    },
+    "crystalSystem": "Monoclinic",
+    "family": "Silicate • Mica",
+    "silicateType": "Phyllosilicate (sheet silicate)",
+    "polymorphs": "Polymorphic 2M/1M stacking variants",
+    "uses": "Lithium ore & ornamental slabs",
+    "notes": "Lilac mica from rare-element pegmatites.",
+    "typoSafeForms": [
+      "lepidolite"
+    ]
+  },
+  {
+    "id": "Limonite",
+    "name": "Limonite",
+    "folder": "Limonite",
+    "aliases": [],
+    "count": 235,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "(FeO(OH))·nH₂O",
+    "hardness": "4-5.5",
+    "hardnessParsed": {
+      "min": 4,
+      "max": 5.5,
+      "mid": 4.75
+    },
+    "streak": "Yellowish brown",
+    "cleavage": "None; earthy fracture",
+    "specificGravity": "3.3-3.9",
+    "specificGravityParsed": {
+      "min": 3.3,
+      "max": 3.9,
+      "mid": 3.6
+    },
+    "crystalSystem": "Amorphous",
+    "family": "Oxide/hydroxide mixture",
+    "silicateType": "",
+    "polymorphs": "",
+    "uses": "Iron ore, pigment",
+    "notes": "Amorphous aggregate of hydrated iron oxides; forms goethite-rich bog iron.",
+    "typoSafeForms": []
+  },
+  {
+    "id": "Magnesite",
+    "name": "Magnesite",
+    "folder": "Magnesite",
+    "aliases": [],
+    "count": 150,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "MgCO₃",
+    "hardness": "3.5-4.5",
+    "hardnessParsed": {
+      "min": 3.5,
+      "max": 4.5,
+      "mid": 4
+    },
+    "streak": "White",
+    "cleavage": "Perfect rhombohedral (3 directions)",
+    "specificGravity": "3.00-3.12",
+    "specificGravityParsed": {
+      "min": 3,
+      "max": 3.12,
+      "mid": 3.06
+    },
+    "crystalSystem": "Trigonal",
+    "family": "Carbonate mineral",
+    "silicateType": "",
+    "polymorphs": "",
+    "uses": "Magnesium ore, refractory bricks",
+    "notes": "Occurs in altered ultramafic rocks and sedimentary deposits; effervesces slowly in warm dilute HCl.",
+    "typoSafeForms": []
+  },
+  {
+    "id": "Magnetite",
+    "name": "Magnetite",
+    "folder": "Magnetite",
+    "aliases": [],
+    "count": 445,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "Fe₃O₄",
+    "hardness": "5.5-6.5",
+    "hardnessParsed": {
+      "min": 5.5,
+      "max": 6.5,
+      "mid": 6
+    },
+    "streak": "Black",
+    "cleavage": "None; uneven fracture",
+    "specificGravity": "5.15-5.18",
+    "specificGravityParsed": {
+      "min": 5.15,
+      "max": 5.18,
+      "mid": 5.165
+    },
+    "crystalSystem": "Isometric",
+    "family": "Oxide mineral",
+    "silicateType": "",
+    "polymorphs": "",
+    "uses": "Iron ore, magnetic applications",
+    "notes": "Strongly magnetic spinel common in igneous and metamorphic rocks.",
+    "typoSafeForms": []
+  },
+  {
+    "id": "Malachite",
+    "name": "Malachite",
+    "folder": "Malachite",
+    "aliases": [],
+    "count": 148,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "Cu₂CO₃(OH)₂",
+    "hardness": "3.5-4",
+    "hardnessParsed": {
+      "min": 3.5,
+      "max": 4,
+      "mid": 3.75
+    },
+    "streak": "Light green",
+    "cleavage": "Perfect {201}; fair {010}",
+    "specificGravity": "3.90-4.05",
+    "specificGravityParsed": {
+      "min": 3.9,
+      "max": 4.05,
+      "mid": 3.975
+    },
+    "crystalSystem": "Monoclinic",
+    "family": "Carbonate mineral",
+    "silicateType": "",
+    "polymorphs": "",
+    "uses": "Copper ore, ornamental carvings",
+    "notes": "Banded botryoidal masses with vibrant green color; effervesces with warm dilute HCl releasing CO₂.",
+    "typoSafeForms": [
+      "malachite"
+    ]
+  },
+  {
+    "id": "MilkyQuartz",
+    "name": "Milky Quartz",
+    "folder": "MilkyQuartz",
+    "aliases": [],
+    "count": 148,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "SiO₂",
+    "hardness": "7",
+    "hardnessParsed": {
+      "min": 7,
+      "max": 7,
+      "mid": 7
+    },
+    "streak": "White",
+    "cleavage": "None; conchoidal fracture",
+    "specificGravity": "2.65",
+    "specificGravityParsed": {
+      "min": 2.65,
+      "max": 2.65,
+      "mid": 2.65
+    },
+    "crystalSystem": "Hexagonal (trigonal)",
+    "family": "Silicate • Quartz",
+    "silicateType": "Tectosilicate (framework silicate)",
+    "polymorphs": "Cristobalite, tridymite, coesite, stishovite",
+    "uses": "Gem & lapidary, common rock-forming mineral",
+    "notes": "Opaque white quartz containing numerous fluid inclusions. Defines Mohs hardness 7.",
+    "typoSafeForms": [
+      "milkyquartz"
+    ]
+  },
+  {
+    "id": "Muscovite",
+    "name": "Muscovite",
+    "folder": "Muscovite",
+    "aliases": [],
+    "count": 230,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "KAl₂(AlSi₃O₁₀)(OH)₂",
+    "hardness": "2-3",
+    "hardnessParsed": {
+      "min": 2,
+      "max": 3,
+      "mid": 2.5
+    },
+    "streak": "White",
+    "cleavage": "Perfect basal {001}",
+    "specificGravity": "2.76-2.88",
+    "specificGravityParsed": {
+      "min": 2.76,
+      "max": 2.88,
+      "mid": 2.82
+    },
+    "crystalSystem": "Monoclinic",
+    "family": "Silicate • Mica",
+    "silicateType": "Phyllosilicate (sheet silicate)",
+    "polymorphs": "Polymorphic 2M/1M stacking variants",
+    "uses": "Electrical insulation, heat-resistant windows",
+    "notes": "Excellent basal cleavage into thin flexible sheets.",
+    "typoSafeForms": [
+      "muscovite"
+    ]
+  },
+  {
+    "id": "Olivine",
+    "name": "Olivine",
+    "folder": "Olivine",
+    "aliases": [],
+    "count": 149,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "(Mg,Fe)₂SiO₄",
+    "hardness": "6.5-7",
+    "hardnessParsed": {
+      "min": 6.5,
+      "max": 7,
+      "mid": 6.75
+    },
+    "streak": "Colorless",
+    "cleavage": "Poor {010} and {100}; conchoidal fracture common",
+    "specificGravity": "3.27-3.37",
+    "specificGravityParsed": {
+      "min": 3.27,
+      "max": 3.37,
+      "mid": 3.32
+    },
+    "crystalSystem": "Orthorhombic",
+    "family": "Silicate • Nesosilicate",
+    "silicateType": "Nesosilicate (isolated tetrahedra)",
+    "polymorphs": "Wadsleyite, ringwoodite (high-pressure polymorphs)",
+    "uses": "Refractory sand; gem variety peridot",
+    "notes": "Occurs in mafic and ultramafic rocks; weathers quickly at surface.",
+    "typoSafeForms": [
+      "olivine"
+    ]
+  },
+  {
+    "id": "Opal",
+    "name": "Opal",
+    "folder": "Opal",
+    "aliases": [],
+    "count": 393,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "SiO₂·nH₂O",
+    "hardness": "5.5-6.5",
+    "hardnessParsed": {
+      "min": 5.5,
+      "max": 6.5,
+      "mid": 6
+    },
+    "streak": "White",
+    "cleavage": "None; conchoidal fracture",
+    "specificGravity": "1.9-2.2",
+    "specificGravityParsed": {
+      "min": 1.9,
+      "max": 2.2,
+      "mid": 2.05
+    },
+    "crystalSystem": "Amorphous",
+    "family": "Mineraloid",
+    "silicateType": "",
+    "polymorphs": "",
+    "uses": "Gemstone",
+    "notes": "Amorphous hydrated silica; precious opal shows play-of-color.",
+    "typoSafeForms": []
+  },
+  {
+    "id": "Orthoclase",
+    "name": "Orthoclase",
+    "folder": "Orthoclase",
+    "aliases": [],
+    "count": 274,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "KAlSi₃O₈",
+    "hardness": "6-6.5",
+    "hardnessParsed": {
+      "min": 6,
+      "max": 6.5,
+      "mid": 6.25
+    },
+    "streak": "White",
+    "cleavage": "Two directions at ~90° (prismatic)",
+    "specificGravity": "2.56",
+    "specificGravityParsed": {
+      "min": 2.56,
+      "max": 2.56,
+      "mid": 2.56
+    },
+    "crystalSystem": "Monoclinic",
+    "family": "Silicate • Feldspar",
+    "silicateType": "Tectosilicate (framework silicate)",
+    "polymorphs": "",
+    "uses": "Ceramics, glass manufacturing",
+    "notes": "Potassium feldspar; Carlsbad twinning is diagnostic. Defines Mohs hardness 6.",
+    "typoSafeForms": [
+      "orthoclase"
+    ]
+  },
+  {
+    "id": "Prehnite",
+    "name": "Prehnite",
+    "folder": "Prehnite",
+    "aliases": [],
+    "count": 150,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "Ca₂Al(AlSi₃O₁₀)(OH)₂",
+    "hardness": "6-6.5",
+    "hardnessParsed": {
+      "min": 6,
+      "max": 6.5,
+      "mid": 6.25
+    },
+    "streak": "White",
+    "cleavage": "Distinct {010}; poor {110}",
+    "specificGravity": "2.90-3.10",
+    "specificGravityParsed": {
+      "min": 2.9,
+      "max": 3.1,
+      "mid": 3
+    },
+    "crystalSystem": "Orthorhombic",
+    "family": "Silicate • Phyllosilicate",
+    "silicateType": "Phyllosilicate (sheet silicate)",
+    "polymorphs": "",
+    "uses": "Collector mineral, tumbled stone",
+    "notes": "Pastel green botryoidal aggregates lining basaltic cavities.",
+    "typoSafeForms": [
+      "prehnite"
+    ]
+  },
+  {
+    "id": "Pyrite",
+    "name": "Pyrite",
+    "folder": "Pyrite",
+    "aliases": [],
+    "count": 148,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "FeS₂",
+    "hardness": "6-6.5",
+    "hardnessParsed": {
+      "min": 6,
+      "max": 6.5,
+      "mid": 6.25
+    },
+    "streak": "Greenish black",
+    "cleavage": "Poor {001}; indistinct cubic parting",
+    "specificGravity": "4.9-5.2",
+    "specificGravityParsed": {
+      "min": 4.9,
+      "max": 5.2,
+      "mid": 5.05
+    },
+    "crystalSystem": "Isometric",
+    "family": "Sulfide mineral",
+    "silicateType": "",
+    "polymorphs": "Marcasite (orthorhombic polymorph)",
+    "uses": "Sulfuric acid feedstock, collector cubes",
+    "notes": "Brassy-yellow crystals forming cubes, pyritohedra, and framboids.",
+    "typoSafeForms": []
+  },
+  {
+    "id": "Pyrolusite",
+    "name": "Pyrolusite",
+    "folder": "Pyrolusite",
+    "aliases": [],
+    "count": 188,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "MnO₂",
+    "hardness": "2-2.5",
+    "hardnessParsed": {
+      "min": 2,
+      "max": 2.5,
+      "mid": 2.25
+    },
+    "streak": "Black",
+    "cleavage": "Perfect {110}",
+    "specificGravity": "4.7-5.1",
+    "specificGravityParsed": {
+      "min": 4.7,
+      "max": 5.1,
+      "mid": 4.9
+    },
+    "crystalSystem": "Tetragonal",
+    "family": "Oxide mineral",
+    "silicateType": "",
+    "polymorphs": "Ramsdellite, hollandite",
+    "uses": "Principal manganese ore",
+    "notes": "Black dendritic coatings and fibrous masses; soft metallic luster.",
+    "typoSafeForms": [
+      "pyrolusite"
+    ]
+  },
+  {
+    "id": "Pyromorphite",
+    "name": "Pyromorphite",
+    "folder": "Pyromorphite",
+    "aliases": [],
+    "count": 567,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "Pb₅(PO₄)₃Cl",
+    "hardness": "3.5-4",
+    "hardnessParsed": {
+      "min": 3.5,
+      "max": 4,
+      "mid": 3.75
+    },
+    "streak": "White",
+    "cleavage": "Poor {10-11}",
+    "specificGravity": "6.8-7.1",
+    "specificGravityParsed": {
+      "min": 6.8,
+      "max": 7.1,
+      "mid": 6.95
+    },
+    "crystalSystem": "Hexagonal",
+    "family": "Phosphate mineral",
+    "silicateType": "",
+    "polymorphs": "",
+    "uses": "Secondary lead ore",
+    "notes": "Bright green barrel-shaped crystals from oxidized lead veins.",
+    "typoSafeForms": [
+      "pyromorphite"
+    ]
+  },
+  {
+    "id": "Rhodochrosite",
+    "name": "Rhodochrosite",
+    "folder": "Rhodochrosite",
+    "aliases": [],
+    "count": 546,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "MnCO₃",
+    "hardness": "3.5-4",
+    "hardnessParsed": {
+      "min": 3.5,
+      "max": 4,
+      "mid": 3.75
+    },
+    "streak": "White",
+    "cleavage": "Perfect rhombohedral (3 directions)",
+    "specificGravity": "3.50-3.70",
+    "specificGravityParsed": {
+      "min": 3.5,
+      "max": 3.7,
+      "mid": 3.6
+    },
+    "crystalSystem": "Trigonal",
+    "family": "Carbonate mineral",
+    "silicateType": "",
+    "polymorphs": "",
+    "uses": "Gemstone; manganese ore",
+    "notes": "Pink to red banded layers in hydrothermal veins; effervesces in warm dilute HCl.",
+    "typoSafeForms": [
+      "rhodochrosite"
+    ]
+  },
+  {
+    "id": "Rhodonite",
+    "name": "Rhodonite",
+    "folder": "Rhodonite",
+    "aliases": [],
+    "count": 252,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "MnSiO₃",
+    "hardness": "5.5-6.5",
+    "hardnessParsed": {
+      "min": 5.5,
+      "max": 6.5,
+      "mid": 6
+    },
+    "streak": "White",
+    "cleavage": "Perfect {110}; good {001}",
+    "specificGravity": "3.55-3.76",
+    "specificGravityParsed": {
+      "min": 3.55,
+      "max": 3.76,
+      "mid": 3.655
+    },
+    "crystalSystem": "Triclinic",
+    "family": "Silicate • Inosilicate",
+    "silicateType": "Inosilicate (single-chain silicate)",
+    "polymorphs": "",
+    "uses": "Gemstone, manganese indicator",
+    "notes": "Pink manganese silicate often veined with black manganese oxides.",
+    "typoSafeForms": [
+      "rhodonite"
+    ]
+  },
+  {
+    "id": "RockCrystal",
+    "name": "Rock Crystal",
+    "folder": "RockCrystal",
+    "aliases": [],
+    "count": 148,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "SiO₂",
+    "hardness": "7",
+    "hardnessParsed": {
+      "min": 7,
+      "max": 7,
+      "mid": 7
+    },
+    "streak": "White",
+    "cleavage": "None; conchoidal fracture",
+    "specificGravity": "2.65",
+    "specificGravityParsed": {
+      "min": 2.65,
+      "max": 2.65,
+      "mid": 2.65
+    },
+    "crystalSystem": "Hexagonal (trigonal)",
+    "family": "Silicate • Quartz",
+    "silicateType": "Tectosilicate (framework silicate)",
+    "polymorphs": "Cristobalite, tridymite, coesite, stishovite",
+    "uses": "Gem & lapidary, common rock-forming mineral",
+    "notes": "Colorless, transparent quartz prized for clarity. Defines Mohs hardness 7.",
+    "typoSafeForms": [
+      "rockcrystal"
+    ]
+  },
+  {
+    "id": "RoseQuartz",
+    "name": "Rose Quartz",
+    "folder": "RoseQuartz",
+    "aliases": [],
+    "count": 148,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "SiO₂",
+    "hardness": "7",
+    "hardnessParsed": {
+      "min": 7,
+      "max": 7,
+      "mid": 7
+    },
+    "streak": "White",
+    "cleavage": "None; conchoidal fracture",
+    "specificGravity": "2.65",
+    "specificGravityParsed": {
+      "min": 2.65,
+      "max": 2.65,
+      "mid": 2.65
+    },
+    "crystalSystem": "Hexagonal (trigonal)",
+    "family": "Silicate • Quartz",
+    "silicateType": "Tectosilicate (framework silicate)",
+    "polymorphs": "Cristobalite, tridymite, coesite, stishovite",
+    "uses": "Gem & lapidary, common rock-forming mineral",
+    "notes": "Pink quartz colored by titanium, iron, or manganese inclusions. Defines Mohs hardness 7.",
+    "typoSafeForms": [
+      "rosequartz"
+    ]
+  },
+  {
+    "id": "Rutile",
+    "name": "Rutile",
+    "folder": "Rutile",
+    "aliases": [],
+    "count": 458,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "TiO₂",
+    "hardness": "6-6.5",
+    "hardnessParsed": {
+      "min": 6,
+      "max": 6.5,
+      "mid": 6.25
+    },
+    "streak": "Pale brown",
+    "cleavage": "Distinct {110}; {101}",
+    "specificGravity": "4.2-4.3",
+    "specificGravityParsed": {
+      "min": 4.2,
+      "max": 4.3,
+      "mid": 4.25
+    },
+    "crystalSystem": "Tetragonal",
+    "family": "Oxide mineral",
+    "silicateType": "",
+    "polymorphs": "Anatase, brookite",
+    "uses": "Titanium dioxide pigment feedstock",
+    "notes": "High-relief tetragonal crystals often included in quartz.",
+    "typoSafeForms": [
+      "rutile"
+    ]
+  },
+  {
+    "id": "SatinSpar",
+    "name": "Satin Spar",
+    "folder": "SatinSpar",
+    "aliases": [],
+    "count": 62,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "CaSO₄·2H₂O",
+    "hardness": "2",
+    "hardnessParsed": {
+      "min": 2,
+      "max": 2,
+      "mid": 2
+    },
+    "streak": "White",
+    "cleavage": "Perfect {010}; distinct {100}/{011} (66°/114°)",
+    "specificGravity": "2.30",
+    "specificGravityParsed": {
+      "min": 2.3,
+      "max": 2.3,
+      "mid": 2.3
+    },
+    "crystalSystem": "Monoclinic",
+    "family": "Sulfate • Gypsum group",
+    "silicateType": "",
+    "polymorphs": "Anhydrite (CaSO₄), bassanite (CaSO₄·0.5H₂O)",
+    "uses": "Plaster, drywall, carvings",
+    "notes": "Fibrous gypsum showing silky chatoyancy. Defines Mohs hardness 2.",
+    "typoSafeForms": [
+      "satinspar"
+    ]
+  },
+  {
+    "id": "Selenite",
+    "name": "Selenite",
+    "folder": "Selenite",
+    "aliases": [],
+    "count": 152,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "CaSO₄·2H₂O",
+    "hardness": "2",
+    "hardnessParsed": {
+      "min": 2,
+      "max": 2,
+      "mid": 2
+    },
+    "streak": "White",
+    "cleavage": "Perfect {010}; distinct {100}/{011} (66°/114°)",
+    "specificGravity": "2.30",
+    "specificGravityParsed": {
+      "min": 2.3,
+      "max": 2.3,
+      "mid": 2.3
+    },
+    "crystalSystem": "Monoclinic",
+    "family": "Sulfate • Gypsum group",
+    "silicateType": "",
+    "polymorphs": "Anhydrite (CaSO₄), bassanite (CaSO₄·0.5H₂O)",
+    "uses": "Plaster, drywall, carvings",
+    "notes": "Transparent gypsum crystals; may form swallowtail twins. Defines Mohs hardness 2.",
+    "typoSafeForms": []
+  },
+  {
+    "id": "Siderite",
+    "name": "Siderite",
+    "folder": "Siderite",
+    "aliases": [],
+    "count": 150,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "FeCO₃",
+    "hardness": "3.5-4.5",
+    "hardnessParsed": {
+      "min": 3.5,
+      "max": 4.5,
+      "mid": 4
+    },
+    "streak": "White",
+    "cleavage": "Perfect rhombohedral (3 directions)",
+    "specificGravity": "3.90-4.00",
+    "specificGravityParsed": {
+      "min": 3.9,
+      "max": 4,
+      "mid": 3.95
+    },
+    "crystalSystem": "Trigonal",
+    "family": "Carbonate mineral",
+    "silicateType": "",
+    "polymorphs": "",
+    "uses": "Iron ore",
+    "notes": "Brown rhombohedra in sedimentary iron formations and veins; effervesces slowly in warm dilute HCl.",
+    "typoSafeForms": [
+      "siderite"
+    ]
+  },
+  {
+    "id": "Silver",
+    "name": "Silver",
+    "folder": "Silver",
+    "aliases": [],
+    "count": 150,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "Ag",
+    "hardness": "2.5-3",
+    "hardnessParsed": {
+      "min": 2.5,
+      "max": 3,
+      "mid": 2.75
+    },
+    "streak": "Silver white",
+    "cleavage": "None; hackly fracture",
+    "specificGravity": "10.5",
+    "specificGravityParsed": {
+      "min": 10.5,
+      "max": 10.5,
+      "mid": 10.5
+    },
+    "crystalSystem": "Isometric",
+    "family": "Native element",
+    "silicateType": "",
+    "polymorphs": "",
+    "uses": "Precious metal, electronics",
+    "notes": "Occurs as wires, plates, or dendrites in hydrothermal veins.",
+    "typoSafeForms": [
+      "silver"
+    ]
+  },
+  {
+    "id": "SmokyQuartz",
+    "name": "Smoky Quartz",
+    "folder": "SmokyQuartz",
+    "aliases": [],
+    "count": 148,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "SiO₂",
+    "hardness": "7",
+    "hardnessParsed": {
+      "min": 7,
+      "max": 7,
+      "mid": 7
+    },
+    "streak": "White",
+    "cleavage": "None; conchoidal fracture",
+    "specificGravity": "2.65",
+    "specificGravityParsed": {
+      "min": 2.65,
+      "max": 2.65,
+      "mid": 2.65
+    },
+    "crystalSystem": "Hexagonal (trigonal)",
+    "family": "Silicate • Quartz",
+    "silicateType": "Tectosilicate (framework silicate)",
+    "polymorphs": "Cristobalite, tridymite, coesite, stishovite",
+    "uses": "Gem & lapidary, common rock-forming mineral",
+    "notes": "Brown to gray quartz darkened by irradiation. Defines Mohs hardness 7.",
+    "typoSafeForms": [
+      "smokyquartz"
+    ]
+  },
+  {
+    "id": "Sodalite",
+    "name": "Sodalite",
+    "folder": "Sodalite",
+    "aliases": [],
+    "count": 204,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "Na₈(Al₆Si₆O₂₄)Cl₂",
+    "hardness": "5.5-6",
+    "hardnessParsed": {
+      "min": 5.5,
+      "max": 6,
+      "mid": 5.75
+    },
+    "streak": "White",
+    "cleavage": "Poor {110}; commonly conchoidal fracture",
+    "specificGravity": "2.2-2.3",
+    "specificGravityParsed": {
+      "min": 2.2,
+      "max": 2.3,
+      "mid": 2.25
+    },
+    "crystalSystem": "Isometric",
+    "family": "Silicate • Feldspathoid",
+    "silicateType": "Tectosilicate (framework silicate)",
+    "polymorphs": "",
+    "uses": "Decorative stone; fluoresces orange",
+    "notes": "Royal blue feldspathoid from silica-poor igneous rocks.",
+    "typoSafeForms": [
+      "sodalite"
+    ]
+  },
+  {
+    "id": "Sphalerite",
+    "name": "Sphalerite",
+    "folder": "Sphalerite",
+    "aliases": [],
+    "count": 148,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "ZnS",
+    "hardness": "3.5-4",
+    "hardnessParsed": {
+      "min": 3.5,
+      "max": 4,
+      "mid": 3.75
+    },
+    "streak": "White to brown",
+    "cleavage": "Perfect dodecahedral (6 directions)",
+    "specificGravity": "3.9-4.1",
+    "specificGravityParsed": {
+      "min": 3.9,
+      "max": 4.1,
+      "mid": 4
+    },
+    "crystalSystem": "Isometric",
+    "family": "Sulfide mineral",
+    "silicateType": "",
+    "polymorphs": "Wurtzite (hexagonal polymorph)",
+    "uses": "Main zinc ore",
+    "notes": "Resinous to adamantine luster; many specimens fluoresce orange.",
+    "typoSafeForms": [
+      "sphalerite"
+    ]
+  },
+  {
+    "id": "Spodumene",
+    "name": "Spodumene",
+    "folder": "Spodumene",
+    "aliases": [
+      "Hiddenite",
+      "Kunzite"
+    ],
+    "count": 393,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "LiAlSi₂O₆",
+    "hardness": "6.5-7",
+    "hardnessParsed": {
+      "min": 6.5,
+      "max": 7,
+      "mid": 6.75
+    },
+    "streak": "Pale gray",
+    "cleavage": "Two directions at ~87° & 93°",
+    "specificGravity": "3.2",
+    "specificGravityParsed": {
+      "min": 3.2,
+      "max": 3.2,
+      "mid": 3.2
+    },
+    "crystalSystem": "Monoclinic",
+    "family": "Silicate • Pyroxene",
+    "silicateType": "Inosilicate (single-chain silicate)",
+    "polymorphs": "β-spodumene (high-temperature polymorph)",
+    "uses": "Major lithium ore; gem varieties kunzite & hiddenite",
+    "notes": "Occurs in lithium-rich pegmatites; shows perfect prismatic cleavage.",
+    "typoSafeForms": [
+      "hiddenite",
+      "kunzite",
+      "spodumene"
+    ]
+  },
+  {
+    "id": "Staurolite",
+    "name": "Staurolite",
+    "folder": "Staurolite",
+    "aliases": [],
+    "count": 232,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "(Fe,Mg)₂Al₉Si₄O₂₃(OH)",
+    "hardness": "7-7.5",
+    "hardnessParsed": {
+      "min": 7,
+      "max": 7.5,
+      "mid": 7.25
+    },
+    "streak": "White",
+    "cleavage": "Poor {010}; parting on {100}",
+    "specificGravity": "3.74",
+    "specificGravityParsed": {
+      "min": 3.74,
+      "max": 3.74,
+      "mid": 3.74
+    },
+    "crystalSystem": "Monoclinic",
+    "family": "Silicate • Nesosilicate",
+    "silicateType": "Nesosilicate (isolated tetrahedra)",
+    "polymorphs": "",
+    "uses": "Metamorphic index mineral",
+    "notes": "Iconic cruciform twins nicknamed 'fairy crosses'.",
+    "typoSafeForms": [
+      "staurolite"
+    ]
+  },
+  {
+    "id": "Stibnite",
+    "name": "Stibnite",
+    "folder": "Stibnite",
+    "aliases": [],
+    "count": 478,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "Sb₂S₃",
+    "hardness": "2",
+    "hardnessParsed": {
+      "min": 2,
+      "max": 2,
+      "mid": 2
+    },
+    "streak": "Lead gray",
+    "cleavage": "Perfect {010}; good {100}",
+    "specificGravity": "4.6",
+    "specificGravityParsed": {
+      "min": 4.6,
+      "max": 4.6,
+      "mid": 4.6
+    },
+    "crystalSystem": "Orthorhombic",
+    "family": "Sulfide mineral",
+    "silicateType": "",
+    "polymorphs": "",
+    "uses": "Primary antimony ore",
+    "notes": "Long metallic needles often arranged in sprays.",
+    "typoSafeForms": []
+  },
+  {
+    "id": "Stilbite",
+    "name": "Stilbite",
+    "folder": "Stilbite",
+    "aliases": [],
+    "count": 148,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "NaCa₄(Si₂₇Al₉)O₇₂·28H₂O",
+    "hardness": "3.5-4",
+    "hardnessParsed": {
+      "min": 3.5,
+      "max": 4,
+      "mid": 3.75
+    },
+    "streak": "White",
+    "cleavage": "Perfect {010}; good {101}",
+    "specificGravity": "2.1-2.2",
+    "specificGravityParsed": {
+      "min": 2.1,
+      "max": 2.2,
+      "mid": 2.15
+    },
+    "crystalSystem": "Monoclinic",
+    "family": "Silicate • Zeolite",
+    "silicateType": "Tectosilicate (framework silicate)",
+    "polymorphs": "",
+    "uses": "Zeolite collector mineral",
+    "notes": "Radiating sheaves with pearly luster in basalt vesicles.",
+    "typoSafeForms": []
+  },
+  {
+    "id": "Sulfur",
+    "name": "Sulfur",
+    "folder": "Sulfur",
+    "aliases": [],
+    "count": 321,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "S",
+    "hardness": "1.5-2.5",
+    "hardnessParsed": {
+      "min": 1.5,
+      "max": 2.5,
+      "mid": 2
+    },
+    "streak": "White",
+    "cleavage": "Poor on {001} and {010}",
+    "specificGravity": "2.05",
+    "specificGravityParsed": {
+      "min": 2.05,
+      "max": 2.05,
+      "mid": 2.05
+    },
+    "crystalSystem": "Orthorhombic",
+    "family": "Native element",
+    "silicateType": "",
+    "polymorphs": "Monoclinic sulfur, plastic sulfur",
+    "uses": "Sulfuric acid, fertilizers",
+    "notes": "Bright yellow brittle crystals associated with volcanic and evaporite settings.",
+    "typoSafeForms": [
+      "sulfur"
+    ]
+  },
+  {
+    "id": "Talc",
+    "name": "Talc",
+    "folder": "Talc",
+    "aliases": [],
+    "count": 173,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "Mg₃Si₄O₁₀(OH)₂",
+    "hardness": "1",
+    "hardnessParsed": {
+      "min": 1,
+      "max": 1,
+      "mid": 1
+    },
+    "streak": "White",
+    "cleavage": "Perfect basal {001}",
+    "specificGravity": "2.70-2.80",
+    "specificGravityParsed": {
+      "min": 2.7,
+      "max": 2.8,
+      "mid": 2.75
+    },
+    "crystalSystem": "Triclinic",
+    "family": "Silicate • Phyllosilicate",
+    "silicateType": "Phyllosilicate (sheet silicate)",
+    "polymorphs": "Pyrophyllite (Al-analogue)",
+    "uses": "Talcum powder, ceramics",
+    "notes": "Softest mineral on the Mohs scale; greasy feel. Defines Mohs hardness 1.",
+    "typoSafeForms": []
+  },
+  {
+    "id": "TigersEye",
+    "name": "Tiger's Eye",
+    "folder": "TigersEye",
+    "aliases": [
+      "Tiger's eye"
+    ],
+    "count": 150,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "SiO₂",
+    "hardness": "7",
+    "hardnessParsed": {
+      "min": 7,
+      "max": 7,
+      "mid": 7
+    },
+    "streak": "White",
+    "cleavage": "None; conchoidal fracture",
+    "specificGravity": "2.65",
+    "specificGravityParsed": {
+      "min": 2.65,
+      "max": 2.65,
+      "mid": 2.65
+    },
+    "crystalSystem": "Hexagonal (trigonal)",
+    "family": "Silicate • Quartz",
+    "silicateType": "Tectosilicate (framework silicate)",
+    "polymorphs": "Cristobalite, tridymite, coesite, stishovite",
+    "uses": "Gem & lapidary, common rock-forming mineral",
+    "notes": "Quartz pseudomorph after crocidolite; chatoyant golden bands. Defines Mohs hardness 7.",
+    "typoSafeForms": [
+      "tigerseye"
+    ]
+  },
+  {
+    "id": "Topaz",
+    "name": "Topaz",
+    "folder": "Topaz",
+    "aliases": [],
+    "count": 535,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "Al₂SiO₄(F,OH)₂",
+    "hardness": "8",
+    "hardnessParsed": {
+      "min": 8,
+      "max": 8,
+      "mid": 8
+    },
+    "streak": "Colorless",
+    "cleavage": "Perfect basal {001}; poor {110}",
+    "specificGravity": "3.40-3.60",
+    "specificGravityParsed": {
+      "min": 3.4,
+      "max": 3.6,
+      "mid": 3.5
+    },
+    "crystalSystem": "Orthorhombic",
+    "family": "Silicate • Nesosilicate",
+    "silicateType": "Nesosilicate (isolated tetrahedra)",
+    "polymorphs": "",
+    "uses": "Gemstone, abrasives",
+    "notes": "Prismatic orthorhombic crystals with perfect basal cleavage. Defines Mohs hardness 8.",
+    "typoSafeForms": []
+  },
+  {
+    "id": "Tourmaline",
+    "name": "Tourmaline",
+    "folder": "Tourmaline",
+    "aliases": [],
+    "count": 150,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "(Na,Ca)(Mg,Fe,Li,Al)₃Al₆(BO₃)₃Si₆O₁₈(OH)₄",
+    "hardness": "7-7.5",
+    "hardnessParsed": {
+      "min": 7,
+      "max": 7.5,
+      "mid": 7.25
+    },
+    "streak": "White",
+    "cleavage": "Poor {1011}; uneven fracture",
+    "specificGravity": "3.0-3.3",
+    "specificGravityParsed": {
+      "min": 3,
+      "max": 3.3,
+      "mid": 3.15
+    },
+    "crystalSystem": "Trigonal",
+    "family": "Silicate • Tourmaline group",
+    "silicateType": "Cyclosilicate (ring silicate)",
+    "polymorphs": "",
+    "uses": "Gemstone, piezoelectric devices",
+    "notes": "Strongly pleochroic prisms with triangular cross-sections.",
+    "typoSafeForms": [
+      "tourmaline"
+    ]
+  },
+  {
+    "id": "Tremolite",
+    "name": "Tremolite",
+    "folder": "Tremolite",
+    "aliases": [],
+    "count": 228,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "Ca₂Mg₅Si₈O₂₂(OH)₂",
+    "hardness": "5-6",
+    "hardnessParsed": {
+      "min": 5,
+      "max": 6,
+      "mid": 5.5
+    },
+    "streak": "White to colorless",
+    "cleavage": "Two directions at 56° & 124°",
+    "specificGravity": "3.0",
+    "specificGravityParsed": {
+      "min": 3,
+      "max": 3,
+      "mid": 3
+    },
+    "crystalSystem": "Monoclinic",
+    "family": "Silicate • Amphibole",
+    "silicateType": "Inosilicate (double-chain silicate)",
+    "polymorphs": "",
+    "uses": "Common metamorphic mineral",
+    "notes": "White to pale green amphibole from dolomitic marbles; fibrous forms are regulated asbestos minerals.",
+    "typoSafeForms": [
+      "tremolite"
+    ]
+  },
+  {
+    "id": "Turquoise",
+    "name": "Turquoise",
+    "folder": "Turquoise",
+    "aliases": [],
+    "count": 366,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "CuAl₆(PO₄)₄(OH)₈·4H₂O",
+    "hardness": "5-6",
+    "hardnessParsed": {
+      "min": 5,
+      "max": 6,
+      "mid": 5.5
+    },
+    "streak": "Bluish white",
+    "cleavage": "Poor; typically conchoidal fracture",
+    "specificGravity": "2.6-2.9",
+    "specificGravityParsed": {
+      "min": 2.6,
+      "max": 2.9,
+      "mid": 2.75
+    },
+    "crystalSystem": "Triclinic",
+    "family": "Phosphate mineral",
+    "silicateType": "",
+    "polymorphs": "",
+    "uses": "Gemstone; indicator of copper deposits",
+    "notes": "Blue to green nodules in arid-region copper deposits.",
+    "typoSafeForms": [
+      "turquoise"
+    ]
+  },
+  {
+    "id": "Ulexite",
+    "name": "Ulexite",
+    "folder": "Ulexite",
+    "aliases": [],
+    "count": 189,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "NaCaB₅O₉·8H₂O",
+    "hardness": "2.5",
+    "hardnessParsed": {
+      "min": 2.5,
+      "max": 2.5,
+      "mid": 2.5
+    },
+    "streak": "White",
+    "cleavage": "Perfect {010}; good {100}",
+    "specificGravity": "1.95",
+    "specificGravityParsed": {
+      "min": 1.95,
+      "max": 1.95,
+      "mid": 1.95
+    },
+    "crystalSystem": "Triclinic",
+    "family": "Borate mineral",
+    "silicateType": "",
+    "polymorphs": "",
+    "uses": "Boron source; 'TV rock' fiber-optic effect",
+    "notes": "Silky fibrous bundles that transmit images along fibers.",
+    "typoSafeForms": [
+      "ulexite"
+    ]
+  },
+  {
+    "id": "Vanadinite",
+    "name": "Vanadinite",
+    "folder": "Vanadinite",
+    "aliases": [],
+    "count": 569,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "Pb₅(VO₄)₃Cl",
+    "hardness": "3-4",
+    "hardnessParsed": {
+      "min": 3,
+      "max": 4,
+      "mid": 3.5
+    },
+    "streak": "Yellowish brown",
+    "cleavage": "Poor {10-11}; brittle fracture",
+    "specificGravity": "6.7-7.2",
+    "specificGravityParsed": {
+      "min": 6.7,
+      "max": 7.2,
+      "mid": 6.95
+    },
+    "crystalSystem": "Hexagonal",
+    "family": "Vanadate mineral",
+    "silicateType": "",
+    "polymorphs": "",
+    "uses": "Vanadium and lead ore",
+    "notes": "Hexagonal prisms with brilliant luster in arid, oxidized lead deposits.",
+    "typoSafeForms": [
+      "vanadinite"
+    ]
+  },
+  {
+    "id": "Willemite",
+    "name": "Willemite",
+    "folder": "Willemite",
+    "aliases": [],
+    "count": 313,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "Zn₂SiO₄",
+    "hardness": "5.5",
+    "hardnessParsed": {
+      "min": 5.5,
+      "max": 5.5,
+      "mid": 5.5
+    },
+    "streak": "White",
+    "cleavage": "Poor {10-10}; distinct {0001}",
+    "specificGravity": "3.9-4.2",
+    "specificGravityParsed": {
+      "min": 3.9,
+      "max": 4.2,
+      "mid": 4.05
+    },
+    "crystalSystem": "Trigonal",
+    "family": "Silicate • Nesosilicate",
+    "silicateType": "Nesosilicate (isolated tetrahedra)",
+    "polymorphs": "",
+    "uses": "Zinc ore, strong green fluorescence",
+    "notes": "Hexagonal crystals from Franklin, New Jersey zinc deposits.",
+    "typoSafeForms": [
+      "willemite"
+    ]
+  },
+  {
+    "id": "Wollastonite",
+    "name": "Wollastonite",
+    "folder": "Wollastonite",
+    "aliases": [],
+    "count": 150,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "CaSiO₃",
+    "hardness": "4.5-5",
+    "hardnessParsed": {
+      "min": 4.5,
+      "max": 5,
+      "mid": 4.75
+    },
+    "streak": "White",
+    "cleavage": "Perfect {100}; good {001}",
+    "specificGravity": "2.85-2.95",
+    "specificGravityParsed": {
+      "min": 2.85,
+      "max": 2.95,
+      "mid": 2.9
+    },
+    "crystalSystem": "Triclinic",
+    "family": "Silicate • Inosilicate",
+    "silicateType": "Inosilicate (single-chain silicate)",
+    "polymorphs": "Parawollastonite, pseudowollastonite (high-temperature)",
+    "uses": "Ceramics, plastics reinforcement",
+    "notes": "Occurs in skarns formed by contact metamorphism of limestones.",
+    "typoSafeForms": [
+      "wollastonite"
+    ]
+  },
+  {
+    "id": "Zincite",
+    "name": "Zincite",
+    "folder": "Zincite",
+    "aliases": [],
+    "count": 217,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "ZnO",
+    "hardness": "4",
+    "hardnessParsed": {
+      "min": 4,
+      "max": 4,
+      "mid": 4
+    },
+    "streak": "Yellowish orange",
+    "cleavage": "Perfect basal {0001}; poor {10-10}",
+    "specificGravity": "5.55-5.70",
+    "specificGravityParsed": {
+      "min": 5.55,
+      "max": 5.7,
+      "mid": 5.625
+    },
+    "crystalSystem": "Hexagonal",
+    "family": "Oxide mineral",
+    "silicateType": "",
+    "polymorphs": "Wurtzite (cubic polymorph rare)",
+    "uses": "Minor zinc ore; fluorescent collector mineral",
+    "notes": "Bright red crystals typically associated with franklinite and willemite.",
+    "typoSafeForms": [
+      "zincite"
+    ]
+  },
+  {
+    "id": "Zircon",
+    "name": "Zircon",
+    "folder": "Zircon",
+    "aliases": [],
+    "count": 294,
+    "official": true,
+    "status": "official",
+    "excludedByDefault": false,
+    "formula": "ZrSiO₄",
+    "hardness": "7-7.5",
+    "hardnessParsed": {
+      "min": 7,
+      "max": 7.5,
+      "mid": 7.25
+    },
+    "streak": "White",
+    "cleavage": "Poor {110}; brittle fracture",
+    "specificGravity": "4.60-4.70",
+    "specificGravityParsed": {
+      "min": 4.6,
+      "max": 4.7,
+      "mid": 4.65
+    },
+    "crystalSystem": "Tetragonal",
+    "family": "Silicate • Nesosilicate",
+    "silicateType": "Nesosilicate (isolated tetrahedra)",
+    "polymorphs": "Reidite (high-pressure)",
+    "uses": "U-Pb geochronology, refractory ceramics",
+    "notes": "High-density crystals resistant to weathering; common detrital grain.",
+    "typoSafeForms": [
+      "zircon"
+    ]
+  },
+  {
+    "id": "Apatite",
+    "name": "Apatite",
+    "folder": "Apatite",
+    "aliases": [],
+    "count": 155,
+    "official": false,
+    "status": "additional_source_record",
+    "excludedByDefault": true,
+    "formula": "",
+    "hardness": "",
+    "hardnessParsed": null,
+    "streak": "",
+    "cleavage": "",
+    "specificGravity": "",
+    "specificGravityParsed": null,
+    "crystalSystem": "",
+    "family": "",
+    "silicateType": "",
+    "polymorphs": "",
+    "uses": "",
+    "notes": "",
+    "typoSafeForms": []
+  }
+]

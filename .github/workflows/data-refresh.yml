@@ -1,0 +1,61 @@
+name: Manual Data Refresh (Opens PR, Never Auto-Merges)
+
+on:
+  workflow_dispatch:
+    inputs:
+      verify_images:
+        description: "Re-verify changed image folders + random sample"
+        required: false
+        default: "true"
+      fetch_difficulty:
+        description: "Fetch read-only Firestore imageStats snapshot (no bestBy/bestAt)"
+        required: false
+        default: "true"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install dependencies
+        run: if [ -f package-lock.json ]; then npm ci; else npm install; fi
+
+      - name: Import mineralData.js and rocksData.js
+        run: npm run data:import
+
+      - name: Verify changed image folders + sample
+        if: ${{ inputs.verify_images == 'true' }}
+        run: node scripts/verify-images.mjs --incremental
+
+      - name: Fetch optional read-only difficulty stats
+        if: ${{ inputs.fetch_difficulty == 'true' }}
+        run: npm run data:difficulty
+
+      - name: Rebuild flashcards, sync Edge bundle, and validate
+        run: |
+          npm run data:flashcards
+          npm run data:sync-edge
+          npm run data:validate
+          npm test
+
+      - name: Open Pull Request with diff (manual review required)
+        uses: peter-evans/create-pull-request@v7
+        with:
+          commit-message: "data: refresh scioly.rocks snapshot"
+          branch: data-refresh/scioly-snapshot
+          title: "Data refresh: scioly.rocks snapshot"
+          body: |
+            Automated manual-trigger refresh from `scioly.rocks`.
+            Review `docs/validation-report.md` and the data diff before merging.
+            This workflow never auto-merges.
