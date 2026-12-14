@@ -5,6 +5,7 @@ import { playTone } from "../lib/sound.ts";
 import { appStore } from "../state/appState.ts";
 import { createInitialFsrsState, isCardDue, scheduleFsrsCard } from "../../shared/fsrs.ts";
 import { gradeFlashcardResponse } from "../../shared/grading.ts";
+import { shuffle } from "../../shared/shuffle.ts";
 import type { FlashcardFormat, FlashcardRecord, FsrsRating, SpecimenRecord } from "../../shared/types.ts";
 
 type DeckFilter = "all_minerals" | "all_rocks" | "random_mix" | "one_specimen" | "selected_trait" | "difficult" | "missed";
@@ -38,9 +39,12 @@ export function renderFlashcardsView(): HTMLElement {
       const st = state.cardStates[c.id];
       if (!st) unseen.push(c); else if (isCardDue(st, now)) due.push(c); else upcoming.push(c);
     }
-    due.sort((a, b) => (state.cardStates[b.id]?.lapses ?? 0) - (state.cardStates[a.id]?.lapses ?? 0));
-    if (deckFilter === "random_mix") unseen.sort(() => Math.random() - 0.5);
-    queue = [...due, ...unseen, ...upcoming];
+    // Shuffle within each FSRS bucket (for every deck, not just random_mix) so the
+    // queue isn't in the data file's alphabetical-by-specimen order. Due cards still
+    // come first and still lead with the most-lapsed cards; shuffling before the
+    // stable sort by lapses only randomizes ties.
+    const shuffledDue = shuffle(due).sort((a, b) => (state.cardStates[b.id]?.lapses ?? 0) - (state.cardStates[a.id]?.lapses ?? 0));
+    queue = [...shuffledDue, ...shuffle(unseen), ...shuffle(upcoming)];
     pickNextCard();
   }
 

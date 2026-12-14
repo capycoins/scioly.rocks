@@ -37,11 +37,11 @@ jobs:
 
       - name: Typecheck and build static site
         env:
-          VITE_BASE_PATH: ${{ vars.VITE_BASE_PATH || '/scioly.rocks/' }}
-          VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL || '' }}
-          VITE_SUPABASE_PUBLISHABLE_KEY: ${{ vars.VITE_SUPABASE_PUBLISHABLE_KEY || '' }}
-          VITE_IMAGE_BASE_URL: ${{ vars.VITE_IMAGE_BASE_URL || 'https://www.scioly.rocks' }}
-          VITE_MAIN_SITE_URL: ${{ vars.VITE_MAIN_SITE_URL || 'https://capycoins.github.io/' }}
+          VITE_BASE_PATH: ${{ secrets.VITE_BASE_PATH || '/scioly.rocks/' }}
+          VITE_SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL || '' }}
+          VITE_SUPABASE_PUBLISHABLE_KEY: ${{ secrets.VITE_SUPABASE_PUBLISHABLE_KEY || '' }}
+          VITE_IMAGE_BASE_URL: ${{ secrets.VITE_IMAGE_BASE_URL || 'https://www.scioly.rocks' }}
+          VITE_MAIN_SITE_URL: ${{ secrets.VITE_MAIN_SITE_URL || 'https://capycoins.github.io/' }}
         run: npm run build
 
       - name: Scan built bundle for leaked secrets or banned fields
