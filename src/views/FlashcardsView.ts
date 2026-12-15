@@ -10,6 +10,16 @@ import type { FlashcardFormat, FlashcardRecord, FsrsRating, SpecimenRecord } fro
 
 type DeckFilter = "all_minerals" | "all_rocks" | "random_mix" | "one_specimen" | "selected_trait" | "difficult" | "missed";
 
+// Emoji familiarity ratings, left to right. Each rating maps 1:1 onto the
+// existing FSRS rating it replaces (1=Again, 2=Hard, 3=Good, 4=Easy), so
+// scheduleFsrsCard and the review logic are unchanged.
+const RATING_OPTIONS: { rating: FsrsRating; emoji: string; label: string; colorName: string }[] = [
+  { rating: 1, emoji: "😡", label: "Really unfamiliar", colorName: "Red" },
+  { rating: 2, emoji: "😐", label: "Slightly unfamiliar", colorName: "Orange" },
+  { rating: 3, emoji: "🙂", label: "Somewhat familiar / OK", colorName: "Green" },
+  { rating: 4, emoji: "😊", label: "Really familiar", colorName: "Blue" },
+];
+
 export function renderFlashcardsView(): HTMLElement {
   const root = el("div", { className: "stack" });
   let allCards: FlashcardRecord[] = [], minerals: SpecimenRecord[] = [], rocks: SpecimenRecord[] = [];
@@ -17,6 +27,10 @@ export function renderFlashcardsView(): HTMLElement {
   let queue: FlashcardRecord[] = [], currentCard: FlashcardRecord | null = null;
   let revealed = false, activeChallengeId: string | null = null;
   let gradedResult: { correct: boolean; reason: string; rewardText: string; selectedIdx?: number } | null = null;
+  let selectedRating: FsrsRating | null = null;
+  let segmentEls: HTMLButtonElement[] = [];
+  let selectedMcIndex: number | null = null;
+  let mcOptionEls: HTMLButtonElement[] = [];
 
   const container = el("div", { className: "stack" }, [el("div", { className: "card" }, ["Loading flashcard decks..."])]);
   root.appendChild(container);
@@ -49,7 +63,7 @@ export function renderFlashcardsView(): HTMLElement {
   }
 
   function pickNextCard(): void {
-    revealed = false; gradedResult = null; activeChallengeId = null;
+    revealed = false; gradedResult = null; activeChallengeId = null; selectedRating = null; segmentEls = []; selectedMcIndex = null; mcOptionEls = [];
     currentCard = queue[0] ?? null;
     if (currentCard && currentCard.serverGradable && appStore.getState().user) {
       const cardRef = currentCard;
@@ -70,6 +84,78 @@ export function renderFlashcardsView(): HTMLElement {
     queue = rating === 1 ? [...rest.slice(0, Math.min(3, rest.length)), currentCard, ...rest.slice(Math.min(3, rest.length))] : [...rest, currentCard];
     pickNextCard();
   }
+
+  function updateSegmentSelection(): void {
+    for (const btn of segmentEls) {
+      const rating = Number(btn.dataset.rating) as FsrsRating;
+      const isSelected = rating === selectedRating;
+      btn.classList.toggle("selected", isSelected);
+      btn.setAttribute("aria-checked", String(isSelected));
+      btn.tabIndex = isSelected || (selectedRating === null && rating === 1) ? 0 : -1;
+    }
+  }
+
+  function selectRating(rating: FsrsRating, opts: { focus?: boolean } = {}): void {
+    selectedRating = rating;
+    updateSegmentSelection();
+    if (opts.focus) segmentEls[rating - 1]?.focus();
+  }
+
+  function updateMcSelection(): void {
+    mcOptionEls.forEach((btn, idx) => {
+      const isSelected = idx === selectedMcIndex;
+      btn.classList.toggle("selected", isSelected);
+      btn.setAttribute("aria-pressed", String(isSelected));
+    });
+  }
+
+  function selectMcOption(idx: number): void {
+    selectedMcIndex = idx;
+    updateMcSelection();
+  }
+
+  // Picking (click, 1-4, or ←/→ for the rating) only highlights the choice;
+  // Enter submits it: the MC answer via submitServerGradable(), or the
+  // selected rating via the unchanged advanceQueue() to move on.
+  function onFlashcardKeyDown(ev: KeyboardEvent): void {
+    if (!root.isConnected) { document.removeEventListener("keydown", onFlashcardKeyDown); return; }
+    if (!currentCard || ev.ctrlKey || ev.metaKey || ev.altKey) return;
+    const target = ev.target instanceof HTMLElement ? ev.target : null;
+    const tag = target?.tagName;
+    if (tag === "INPUT" || tag === "SELECT" || tag === "TEXTAREA" || target?.isContentEditable) return;
+    const inView = target === document.body || target === document.documentElement || (target !== null && root.contains(target));
+    if (!inView) return;
+
+    if (!revealed && currentCard.format === "multiple_choice" && currentCard.options?.length) {
+      if (ev.key === "Enter") {
+        if (selectedMcIndex === null) return;
+        ev.preventDefault();
+        void submitServerGradable(selectedMcIndex, selectedMcIndex);
+      } else if (ev.key === "1" || ev.key === "2" || ev.key === "3" || ev.key === "4") {
+        const idx = Number(ev.key) - 1;
+        if (idx < currentCard.options.length) { ev.preventDefault(); selectMcOption(idx); }
+      }
+      return;
+    }
+
+    if (!revealed) return;
+    if (ev.key === "Enter") {
+      if (selectedRating === null) return;
+      ev.preventDefault();
+      advanceQueue(selectedRating);
+    } else if (ev.key === "ArrowRight" || ev.key === "ArrowLeft") {
+      ev.preventDefault();
+      const dir = ev.key === "ArrowRight" ? 1 : -1;
+      const nextIndex = selectedRating === null
+        ? (dir === 1 ? 0 : RATING_OPTIONS.length - 1)
+        : (selectedRating - 1 + dir + RATING_OPTIONS.length) % RATING_OPTIONS.length;
+      selectRating(RATING_OPTIONS[nextIndex].rating, { focus: true });
+    } else if (ev.key === "1" || ev.key === "2" || ev.key === "3" || ev.key === "4") {
+      ev.preventDefault();
+      selectRating(Number(ev.key) as FsrsRating);
+    }
+  }
+  document.addEventListener("keydown", onFlashcardKeyDown);
 
   async function submitServerGradable(answer: string | number, selectedIdx?: number): Promise<void> {
     if (!currentCard || revealed) return;
@@ -153,10 +239,24 @@ export function renderFlashcardsView(): HTMLElement {
     ]);
 
     if (card.format === "multiple_choice" && card.options) {
+      mcOptionEls = [];
+      if (!revealed) {
+        cardBody.appendChild(el("p", { className: "muted", style: "margin:0;font-size:0.9rem;" }, ["Press 1–4 to select an answer, then Enter to submit."]));
+      }
       cardBody.appendChild(el("div", { className: "mc-grid" }, card.options.map((opt, idx) => {
         let cls = "btn mc-option";
+        const isSelected = !revealed && selectedMcIndex === idx;
         if (revealed) { if (idx === card.correctIndex) cls += " selected-correct"; else if (gradedResult?.selectedIdx === idx) cls += " selected-wrong"; }
-        return el("button", { type: "button", className: cls, disabled: revealed, onClick: () => submitServerGradable(idx, idx) }, [`${String.fromCharCode(65 + idx)}. ${opt}`]);
+        else if (isSelected) cls += " selected";
+        const btn = el("button", {
+          type: "button", className: cls, disabled: revealed,
+          "aria-pressed": String(isSelected),
+          "aria-label": `${opt} (key ${idx + 1})`,
+          title: `Select this answer (${idx + 1})`,
+          onClick: () => selectMcOption(idx),
+        }, [`${String.fromCharCode(65 + idx)}. ${opt}`]);
+        mcOptionEls.push(btn);
+        return btn;
       })));
     } else if (card.serverGradable && !revealed) {
       const input = el("input", { className: "input", type: "text", placeholder: card.grading === "numeric" ? "Enter number or range (e.g., 7 or 6-6.5)" : "Type your answer...", autocomplete: "off", "aria-label": "Flashcard answer" }) as HTMLInputElement;
@@ -167,26 +267,41 @@ export function renderFlashcardsView(): HTMLElement {
           el("button", { type: "button", className: "btn", onClick: () => { revealed = true; gradedResult = { correct: false, reason: "Revealed answer.", rewardText: "No CapyCoins earned" }; render(); } }, ["Reveal"]),
         ]),
       ]));
+      if (appStore.getState().settings.autoFocusInput) queueMicrotask(() => input.focus());
     } else if (!revealed) {
       cardBody.appendChild(el("div", { className: "row" }, [el("button", { type: "button", className: "btn btn-primary", onClick: () => { revealed = true; render(); } }, ["Show Answer"])]));
     }
 
     if (revealed) {
+      segmentEls = [];
+      const segments = RATING_OPTIONS.map((opt) => {
+        const isSelected = selectedRating === opt.rating;
+        const btn = el("button", {
+          type: "button",
+          className: `rating-segment rating-segment-${opt.rating}${isSelected ? " selected" : ""}`,
+          "data-rating": String(opt.rating),
+          "data-color": opt.colorName.toLowerCase(),
+          role: "radio",
+          "aria-checked": String(isSelected),
+          "aria-label": `${opt.label} (key ${opt.rating})`,
+          title: `${opt.label} (${opt.rating})`,
+          tabindex: isSelected || (selectedRating === null && opt.rating === 1) ? "0" : "-1",
+          onClick: () => selectRating(opt.rating),
+        }, [opt.emoji]);
+        segmentEls.push(btn);
+        return btn;
+      });
       cardBody.appendChild(el("div", { className: "card stack", style: "background:var(--surface-muted);" }, [
         el("div", { className: "row", style: "justify-content:space-between;" }, [
           el("strong", {}, ["Source Answer:"]),
           gradedResult ? el("span", { className: gradedResult.correct ? "badge badge-success" : "badge badge-danger" }, [gradedResult.correct ? "CORRECT" : "INCORRECT"]) : el("span", { className: "badge" }, ["Self-Rating"]),
         ]),
         el("p", { style: "margin:0;font-size:1.05rem;font-weight:600;" }, [card.answerDisplay]),
-        gradedResult
-          ? el("div", { className: "row" }, [el("span", { className: "muted", style: "font-size:0.86rem;" }, [gradedResult.reason]), el("span", { className: "badge badge-coin" }, [gradedResult.rewardText])])
-          : el("p", { className: "muted", style: "margin:0;font-size:0.85rem;" }, ["Rate your recall to schedule your next FSRS review:"]),
-        el("div", { className: "row" }, [
-          el("button", { type: "button", className: "btn btn-danger btn-sm", onClick: () => advanceQueue(1) }, ["Again"]),
-          el("button", { type: "button", className: "btn btn-sm", onClick: () => advanceQueue(2) }, ["Hard"]),
-          el("button", { type: "button", className: "btn btn-primary btn-sm", onClick: () => advanceQueue(3) }, ["Good"]),
-          el("button", { type: "button", className: "btn btn-sm", onClick: () => advanceQueue(4) }, ["Easy"]),
-        ]),
+        ...(gradedResult
+          ? [el("div", { className: "row" }, [el("span", { className: "muted", style: "font-size:0.86rem;" }, [gradedResult.reason]), el("span", { className: "badge badge-coin" }, [gradedResult.rewardText])])]
+          : []),
+        el("p", { className: "muted", style: "margin:0;font-size:0.9rem;" }, ["How familiar are you with this card? Rate how familiar you are by picking an emoji (or press ←/→ or keys 1–4), then press Enter for the next card."]),
+        el("div", { className: "rating-segments", role: "radiogroup", "aria-label": "Rate how familiar you are with this card" }, segments),
       ]));
     }
     container.replaceChildren(controlsCard, cardBody);

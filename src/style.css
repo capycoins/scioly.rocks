@@ -36,6 +36,7 @@ a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
 .trait-table th{width:34%;color:var(--text-muted);font-weight:600}
 .mc-grid{display:grid;grid-template-columns:1fr;gap:.55rem}
 .mc-option{text-align:left;justify-content:flex-start;padding:.75rem 1rem;font-weight:500}
+.mc-option.selected{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:600}
 .mc-option.selected-correct{background:var(--success-bg);border-color:var(--success);color:var(--success)}
 .mc-option.selected-wrong{background:var(--danger-bg);border-color:var(--danger);color:var(--danger)}
 .hint-list{display:flex;flex-direction:column;gap:.45rem}
@@ -53,4 +54,12 @@ a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
 .chip:hover{color:var(--text)}
 .chip.active{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
 .chip.active:hover{background:var(--accent-hover)}
-@media (max-width:640px){.navbar-inner{padding:.6rem .85rem}.main-container{padding:1rem .85rem 2rem}}
+.rating-segments{display:flex;gap:.25rem;width:100%;max-width:34rem;padding:.3rem;background:var(--surface);border:1px solid var(--border);border-radius:999px}
+.rating-segment{flex:1 1 0;min-width:0;min-height:3.5rem;display:flex;align-items:center;justify-content:center;background:transparent;border:1px solid transparent;border-radius:999px;font-size:1.65rem;line-height:1.25;cursor:pointer;color:var(--text);opacity:.72;transition:background .15s ease,border-color .15s ease,opacity .15s ease,transform .15s ease}
+.rating-segment:hover{background:var(--surface-muted)}
+.rating-segment.selected{opacity:1;color:#fff;transform:scale(1.05)}
+.rating-segment.selected[data-rating="1"]{background:#d92d20;border-color:#b42318}
+.rating-segment.selected[data-rating="2"]{background:#dc6803;border-color:#b54708}
+.rating-segment.selected[data-rating="3"]{background:#12805c;border-color:#0d6a4c}
+.rating-segment.selected[data-rating="4"]{background:#1e6fd9;border-color:#1e5896}
+@media (max-width:640px){.navbar-inner{padding:.6rem .85rem}.main-container{padding:1rem .85rem 2rem}.rating-segment{min-height:3rem;font-size:1.4rem}}
