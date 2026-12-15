@@ -72,6 +72,7 @@ export interface UserSettings {
   theme: "system" | "light" | "dark"; soundEnabled: boolean; reducedMotion: "system" | "on" | "off";
   allowTypoTolerance: boolean; autoFocusInput: boolean; dataSaverSkipLarge: boolean;
   flashcardFormats: FlashcardFormat[]; flashcardDailyGoal: number; showProvisionalBadges: boolean;
+  identificationSelection?: Partial<Record<Subject, string[] | null>>;
 }
 
 export interface IdentificationAttempt {

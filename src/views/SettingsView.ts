@@ -35,8 +35,8 @@ export function renderSettingsView(): HTMLElement {
           el("strong", {}, ["Theme"]),
           el("select", { className: "select", onChange: (ev: Event) => appStore.updateSettings({ theme: (ev.target as HTMLSelectElement).value as "system" | "light" | "dark" }) }, [
             el("option", { value: "system", selected: s.theme === "system" }, ["System default"]),
-            el("option", { value: "light", selected: s.theme === "light" }, ["Light (Calm Sage)"]),
-            el("option", { value: "dark", selected: s.theme === "dark" }, ["Dark (Deep Slate)"]),
+            el("option", { value: "light", selected: s.theme === "light" }, ["Light (Calm Blue)"]),
+            el("option", { value: "dark", selected: s.theme === "dark" }, ["Dark (Deep Navy)"]),
           ]),
         ]),
         el("label", { className: "stack", style: "gap:0.35rem;" }, [

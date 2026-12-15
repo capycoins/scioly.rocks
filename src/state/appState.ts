@@ -9,6 +9,7 @@ export const DEFAULT_SETTINGS: UserSettings = {
   autoFocusInput: true, dataSaverSkipLarge: true,
   flashcardFormats: ["specimen_to_trait", "trait_to_specimen", "reverse_recall", "multiple_choice"],
   flashcardDailyGoal: 20, showProvisionalBadges: true,
+  identificationSelection: { minerals: null, rocks: null },
 };
 
 export interface AppSnapshot {

@@ -7,6 +7,9 @@ import { playTone } from "../lib/sound.ts";
 import { appStore } from "../state/appState.ts";
 import { matchSpecimenGuess } from "../../shared/answerMatcher.ts";
 import { buildMineralHints, buildRockHints, type HintItem } from "../../shared/hints.ts";
+import {
+  detectSpecimenPreset, filterSelectedSpecimens, presetSpecimenIds, reconcileSelectedIds,
+} from "../../shared/specimenSelection.ts";
 import type {
   DifficultySnapshot, DifficultyTier, ImagesManifest, MineralRecord, RewardOutcome, RockRecord, SpecimenRecord, Subject,
 } from "../../shared/types.ts";
@@ -41,6 +44,9 @@ export function renderIdentificationView(subject: Subject): HTMLElement {
   let photoShownAtMs = 0;
   let hintsForCurrent: HintItem[] = [];
   let hintsRevealedCount = 0;
+  let selectedIds: string[] = [];
+  let chipScrollTop = 0;
+  let skipNextAutofocus = false;
   let answered = false;
   let lastOutcome: {
     outcome: "correct" | "wrong" | "skipped" | "revealed"; guess: string; matchedBy?: string;
@@ -50,8 +56,13 @@ export function renderIdentificationView(subject: Subject): HTMLElement {
   const contentArea = el("div", { className: "stack" }, [el("div", { className: "card" }, ["Loading specimen data..."])]);
   const isProvisional = () => !(difficultyData?.statsAvailable?.[subject]);
 
+  function activePool(): SpecimenRecord[] {
+    return filterSelectedSpecimens(specimens, selectedIds);
+  }
+
   function pickCandidate(excludeKey?: string): PhotoCandidate | null {
-    if (specimens.length === 0) return null;
+    const pool = activePool();
+    if (pool.length === 0) return null;
     const settings = appStore.getState().settings;
     const failedUrls = appStore.getState().failedPhotoUrls;
     const skipOversized = isDataSaverActive(settings.dataSaverSkipLarge);
@@ -70,7 +81,7 @@ export function renderIdentificationView(subject: Subject): HTMLElement {
     for (let tries = 0; tries < 80; tries++) {
       let chosenSpec: SpecimenRecord;
       if (!statsReady && accBySpec.size >= 4 && Math.random() < 0.45) {
-        const ranked = [...specimens].sort((a, b) => {
+        const ranked = [...pool].sort((a, b) => {
           const sa = accBySpec.get(a.id), sb = accBySpec.get(b.id);
           const ra = sa ? sa.ok / sa.total : 0.5, rb = sb ? sb.ok / sb.total : 0.5;
           return tier === "hard" ? ra - rb : rb - ra;
@@ -78,7 +89,7 @@ export function renderIdentificationView(subject: Subject): HTMLElement {
         const topSlice = ranked.slice(0, Math.max(5, Math.floor(ranked.length / 3)));
         chosenSpec = topSlice[Math.floor(Math.random() * topSlice.length)];
       } else {
-        chosenSpec = specimens[Math.floor(Math.random() * specimens.length)];
+        chosenSpec = pool[Math.floor(Math.random() * pool.length)];
       }
 
       const fEntry = folderManifestMap?.[chosenSpec.folder];
@@ -109,7 +120,7 @@ export function renderIdentificationView(subject: Subject): HTMLElement {
       return { specimen: chosenSpec, index: chosenIdx, url };
     }
 
-    for (const s of specimens) {
+    for (const s of pool) {
       if (s.count <= 0) continue;
       const url = imageUrl(subject, s.folder, 0);
       if (!failedUrls.has(url)) return { specimen: s, index: 0, url };
@@ -221,6 +232,57 @@ export function renderIdentificationView(subject: Subject): HTMLElement {
     }
   }
 
+  function applySelection(nextIds: string[]): void {
+    const unchanged = nextIds.length === selectedIds.length && nextIds.every((id) => selectedIds.includes(id));
+    if (unchanged) return;
+    selectedIds = nextIds;
+    const prev = appStore.getState().settings.identificationSelection ?? {};
+    appStore.updateSettings({ identificationSelection: { ...prev, [subject]: nextIds } });
+    nextQueued = null;
+    skipNextAutofocus = true;
+    loadQuestion();
+  }
+
+  function buildSelectionCard(): HTMLElement {
+    const preset = detectSpecimenPreset(subject, specimens, selectedIds);
+    const label = subject === "minerals" ? "Minerals to ID" : "Rocks to ID";
+    const presetBar = el("div", { className: "tier-bar", role: "group", "aria-label": "Specimen preset" },
+      (["all", "regionals"] as const).map((p) => el("button", {
+        type: "button", className: `tier-btn${preset === p ? " active" : ""}`,
+        "aria-pressed": preset === p ? "true" : "false",
+        onClick: () => applySelection(presetSpecimenIds(subject, specimens, p)),
+      }, [p === "all" ? "ALL" : "REGIONALS"]))
+    );
+    const chipRow = el("div", { className: "chip-row", role: "group", "aria-label": `${label} selection` },
+      specimens.map((s) => {
+        const active = selectedIds.includes(s.id);
+        return el("button", {
+          type: "button", className: `chip${active ? " active" : ""}`,
+          "aria-pressed": active ? "true" : "false",
+          onClick: () => {
+            if (active && selectedIds.length <= 1) return;
+            applySelection(active ? selectedIds.filter((id) => id !== s.id) : [...selectedIds, s.id]);
+          },
+        }, [s.name]);
+      })
+    );
+    chipRow.scrollTop = chipScrollTop;
+    chipRow.addEventListener("scroll", () => { chipScrollTop = chipRow.scrollTop; });
+    return el("div", { className: "card stack", style: "gap:0.6rem;" }, [
+      el("div", { className: "row", style: "justify-content:space-between;" }, [
+        el("strong", {}, [label]),
+        el("span", { className: "muted", style: "font-size:0.84rem;" }, [
+          `${selectedIds.length} of ${specimens.length} selected${preset === "custom" ? " (Custom)" : ""}`,
+        ]),
+      ]),
+      el("div", { className: "row", style: "justify-content:space-between;" }, [
+        presetBar,
+        el("span", { className: "muted", style: "font-size:0.82rem;" }, ["Tap chips to add or remove specimens. At least one must stay selected."]),
+      ]),
+      chipRow,
+    ]);
+  }
+
   function renderQuestion(): void {
     const state = appStore.getState();
     const provisional = isProvisional();
@@ -246,6 +308,14 @@ export function renderIdentificationView(subject: Subject): HTMLElement {
       tierBar,
     ]);
 
+    if (specimens.length > 0 && activePool().length === 0) {
+      contentArea.replaceChildren(headerCard, el("div", { className: "card stack" }, [
+        el("h2", { style: "margin:0;" }, ["No specimens selected"]),
+        el("p", { className: "muted", style: "margin:0;" }, ["Select at least one mineral or rock below to start identifying."]),
+      ]), buildSelectionCard());
+      return;
+    }
+
     if (consecutiveFailures >= APP_CONFIG.consecutiveFailureLimit || !current) {
       contentArea.replaceChildren(headerCard, el("div", { className: "card stack" }, [
         el("h2", { style: "margin:0;" }, ["Photos unavailable right now"]),
@@ -254,7 +324,7 @@ export function renderIdentificationView(subject: Subject): HTMLElement {
           el("button", { type: "button", className: "btn btn-primary", onClick: () => navigateTo("flashcards") }, ["Go to Flashcards"]),
           el("button", { type: "button", className: "btn", onClick: () => { consecutiveFailures = 0; photoLoadFailures.clear(); appStore.clearFailedPhotoUrls(); nextQueued = null; loadQuestion(); } }, ["Retry Photos"]),
         ]),
-      ]));
+      ]), ...(specimens.length > 0 ? [buildSelectionCard()] : []));
       return;
     }
 
@@ -336,7 +406,8 @@ export function renderIdentificationView(subject: Subject): HTMLElement {
           el("button", { type: "button", className: "btn", onClick: () => finalizeAnswer("skipped", "") }, ["Skip"]),
         ]),
       ]));
-      if (state.settings.autoFocusInput) queueMicrotask(() => guessInput.focus());
+      if (state.settings.autoFocusInput && !skipNextAutofocus) queueMicrotask(() => guessInput.focus());
+      skipNextAutofocus = false;
     } else if (lastOutcome) {
       const bannerClass = lastOutcome.outcome === "correct" ? "badge-success" : lastOutcome.outcome === "wrong" ? "badge-danger" : "badge";
       const heading = lastOutcome.outcome === "correct"
@@ -358,12 +429,16 @@ export function renderIdentificationView(subject: Subject): HTMLElement {
       ]));
       queueMicrotask(() => nextBtn.focus());
     }
-    contentArea.replaceChildren(headerCard, questionCard);
+    contentArea.replaceChildren(headerCard, questionCard, buildSelectionCard());
   }
 
   root.appendChild(contentArea);
   Promise.all([subject === "minerals" ? loadMinerals(false) : loadRocks(), loadImagesManifest(), loadDifficultySnapshot()])
-    .then(([list, imgManifest, diffSnap]) => { specimens = list; manifest = imgManifest; difficultyData = diffSnap; loadQuestion(); })
+    .then(([list, imgManifest, diffSnap]) => {
+      specimens = list; manifest = imgManifest; difficultyData = diffSnap;
+      selectedIds = reconcileSelectedIds(specimens, appStore.getState().settings.identificationSelection?.[subject] ?? null);
+      loadQuestion();
+    })
     .catch((err) => { contentArea.replaceChildren(el("div", { className: "card" }, [`Could not load specimen dataset: ${String(err)}`])); });
   return root;
 }

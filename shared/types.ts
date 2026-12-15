@@ -72,6 +72,8 @@ export interface UserSettings {
   theme: "system" | "light" | "dark"; soundEnabled: boolean; reducedMotion: "system" | "on" | "off";
   allowTypoTolerance: boolean; autoFocusInput: boolean; dataSaverSkipLarge: boolean;
   flashcardFormats: FlashcardFormat[]; flashcardDailyGoal: number; showProvisionalBadges: boolean;
+  /** Per-subject Identification specimen ids; null/undefined means "all specimens". */
+  identificationSelection?: Partial<Record<Subject, string[] | null>>;
 }
 
 export interface IdentificationAttempt {
